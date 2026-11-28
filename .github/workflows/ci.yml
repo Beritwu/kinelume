@@ -1,0 +1,65 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify Workspace
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Checkout companion V2 asset catalog (kinelume-assets)
+        run: |
+          git clone --depth 1 https://github.com/Beritwu/kinelume-assets.git "$RUNNER_TEMP/kinelume-assets"
+          echo "KINELUME_ASSETS_ROOT=$RUNNER_TEMP/kinelume-assets" >> "$GITHUB_ENV"
+        with:
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Setup Python for Kinocut
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup real render stack (FFmpeg, Kinocut, Chrome, Blender 4.2.9 LTS)
+        run: bash scripts/ci/setup-render-stack.sh
+
+      - name: Native render toolchain check (Chrome 147 + FFmpeg)
+        run: |
+          ffmpeg -version | head -n 1
+          ffprobe -version | head -n 1
+          test -x "$CHROME_BIN"
+          "$CHROME_BIN" --version
+
+      - name: Blender render toolchain check (Blender 4.2.9 LTS)
+        run: |
+          test -x "$BLENDER_BIN"
+          "$BLENDER_BIN" --version | head -n 1
+
+      - name: Full workspace verification (shared local/CI entry point)
+        env:
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PUSH_BEFORE_SHA: ${{ github.event.before }}
+        run: bash scripts/ci/verify-workspace.sh

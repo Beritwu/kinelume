@@ -1,0 +1,22 @@
+{
+  "font-only": {
+    "red": 0,
+    "white": 2862,
+    "hash": "sha256:5634bb329bdc2ad724bbfbea7c51922da14315b6d9a3270127e14cea9a93db7b"
+  },
+  "logo-only": {
+    "red": 2704,
+    "white": 1177,
+    "hash": "sha256:cdf0b2c716783e5ad4460b811b2a069204542d285744f134d73e46b54c0b0e45"
+  },
+  "font-logo": {
+    "red": 2704,
+    "white": 2862,
+    "hash": "sha256:ae02c59bdbde8eafd4952a94b27d74c5a57a3d8659b927dec784d19196de4371"
+  },
+  "repeat": {
+    "red": 2704,
+    "white": 2862,
+    "hash": "sha256:ae02c59bdbde8eafd4952a94b27d74c5a57a3d8659b927dec784d19196de4371"
+  }
+}

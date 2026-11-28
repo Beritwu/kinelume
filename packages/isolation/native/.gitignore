@@ -1,0 +1,4 @@
+# Compiled native sandbox artifacts (rebuilt from the .cs sources by build.ps1 /
+# the test suite). Never committed.
+*.exe
+scratch/

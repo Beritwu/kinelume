@@ -1,0 +1,33 @@
+{
+  "name": "@motion/browser-runtime",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./asset-reference": {
+      "types": "./src/asset-reference/index.ts",
+      "default": "./src/asset-reference/index.ts"
+    },
+    "./diagnostic": {
+      "types": "./src/diagnostic/index.ts",
+      "default": "./src/diagnostic/index.ts"
+    },
+    "./frame-clock": {
+      "types": "./src/frame-clock/index.ts",
+      "default": "./src/frame-clock/index.ts"
+    },
+    "./seeded-random": {
+      "types": "./src/seeded-random/index.ts",
+      "default": "./src/seeded-random/index.ts"
+    }
+  }
+}

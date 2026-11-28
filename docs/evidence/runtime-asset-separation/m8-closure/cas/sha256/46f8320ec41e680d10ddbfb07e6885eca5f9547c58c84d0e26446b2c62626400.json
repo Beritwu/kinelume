@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "nodeId": "CLOSURE-S3",
+  "filmId": "continuous-story",
+  "genre": "continuous-story",
+  "title": "Two-shot continuous story with action blend",
+  "clock": {
+    "fps": 12,
+    "frameCount": 8,
+    "durationSec": 0.6666666666666666,
+    "width": 160,
+    "height": 90
+  },
+  "renderers": [
+    "native-chrome-cdp"
+  ],
+  "shots": [
+    {
+      "shotId": "shot-a",
+      "durationFrames": 4,
+      "transitionOut": {
+        "toShotId": "shot-b",
+        "kind": "crossfade",
+        "overlapFrames": 4
+      },
+      "actions": [
+        "wave"
+      ]
+    },
+    {
+      "shotId": "shot-b",
+      "durationFrames": 4,
+      "actions": [
+        "wave",
+        "jump-cheer"
+      ],
+      "rigs": [
+        "adult-engineer",
+        "child-explorer"
+      ]
+    }
+  ],
+  "video": {
+    "sha256": "sha256:98558b2cf8c573254db1d5ccbbcddcc06ede68ba7a7e61b389122920d06dbd51",
+    "bytes": 19018,
+    "codec": "h264",
+    "pixFmt": "yuv420p",
+    "faststart": true,
+    "decodeVerified": true,
+    "ffprobe": {
+      "width": 160,
+      "height": 90,
+      "frameCount": 8,
+      "durationSec": 0.666667,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "hasAudio": true
+    }
+  },
+  "audio": {
+    "narration": true,
+    "bgm": true,
+    "autoDucked": true,
+    "codec": "aac",
+    "speechWindows": [
+      {
+        "startSec": 0,
+        "endSec": 0.5
+      }
+    ],
+    "duckDb": -12,
+    "releaseFrames": 2
+  },
+  "frames": [
+    {
+      "index": 0,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:93fe26324d98f3c67d9742d97cafaf891cadd159c14d48ca2a1e5161f0f9b08b"
+    },
+    {
+      "index": 1,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:94afe0e5a57ed747d0f1eb32d39d943ae8d6030395062a57e68d7f092c5a5b4e"
+    },
+    {
+      "index": 2,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:e94730c3fc0a30eb31bb1131daba8501213c197565d605da04dcfd564fe14300"
+    },
+    {
+      "index": 3,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:05f61261bc4eec1118409d2a7eb7450c8a594bdeb81676088e18c852127e5e8b"
+    },
+    {
+      "index": 4,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:6afc38f0de9dab58a107155302b6a0b8bec94c034912754c02571e9204605ce5"
+    },
+    {
+      "index": 5,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:94afe0e5a57ed747d0f1eb32d39d943ae8d6030395062a57e68d7f092c5a5b4e"
+    },
+    {
+      "index": 6,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:e94730c3fc0a30eb31bb1131daba8501213c197565d605da04dcfd564fe14300"
+    },
+    {
+      "index": 7,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:05f61261bc4eec1118409d2a7eb7450c8a594bdeb81676088e18c852127e5e8b"
+    }
+  ],
+  "cas": {
+    "mp4": "sha256:98558b2cf8c573254db1d5ccbbcddcc06ede68ba7a7e61b389122920d06dbd51"
+  },
+  "evidence": {
+    "output": "output.mp4",
+    "contactSheet": "contact-sheet.png",
+    "keyframeStart": "keyframe-start.png",
+    "keyframeEnd": "keyframe-end.png",
+    "ffprobe": "ffprobe.json",
+    "timeline": "timeline.json",
+    "renderLog": "render-log.json"
+  }
+}

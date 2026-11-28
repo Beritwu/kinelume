@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motion.local/protocol/schema/capability-invocation.schema.json",
+  "$comment": "B' boundary-contract IR entity 'CapabilityInvocation'. Fields copied verbatim from docs/research/motion-mcp-arch-review/04-motion-ir-evaluation.md §5. params is intentionally an open object here: the per-capabilityId family sub-schema is owned by N03-01-capability-manifest-schema and must not be duplicated in this node.",
+  "title": "CapabilityInvocation",
+  "description": "A persisted record that a typed capability family was invoked on a target, with params, optional time binding, and optional seed.",
+  "type": "object",
+  "required": ["capabilityId", "version", "params"],
+  "additionalProperties": false,
+  "properties": {
+    "capabilityId": {
+      "description": "Capability family id, e.g. \"camera.move\" / \"transition\".",
+      "type": "string",
+      "minLength": 1
+    },
+    "version": { "type": "string", "minLength": 1 },
+    "instanceId": {
+      "description": "Stable invocation-instance identity, unique within a shot. It is distinct from `capabilityId`, `version` and the renderer-native `target`; the resolution invocationId (capabilityId@version) is NOT a multi-instance identity.",
+      "type": "string",
+      "minLength": 1
+    },
+    "groupId": {
+      "description": "Stable identity of the recipe/style-pack application group that created this instance. Append preserves prior groups; replace-group targets exactly one group.",
+      "type": "string",
+      "minLength": 1
+    },
+    "seedPolicy": {
+      "description": "Versioned seed policy. `legacy-index` (the default when omitted) preserves the pre-S2 seed behaviour; `instance-id-v1` derives the effective seed from (projectSeed, shotId, instanceId) so reordering other instances never changes this instance's animation.",
+      "type": "string",
+      "enum": ["legacy-index", "instance-id-v1"]
+    },
+    "target": {
+      "description": "Opaque name of a node/layer inside the renderer-native document.",
+      "type": "string"
+    },
+    "params": {
+      "description": "Frozen per-family schema (enums/scalars, no free coordinate scripts). Declared here only as an open object; family sub-schemas are owned by N03-01.",
+      "type": "object"
+    },
+    "time": {
+      "type": "object",
+      "required": ["atFrame"],
+      "additionalProperties": false,
+      "properties": {
+        "atFrame": { "type": "integer" },
+        "durationInFrames": { "type": "integer", "minimum": 1 },
+        "easing": { "$ref": "https://motion.local/protocol/schema/easing.schema.json" }
+      }
+    },
+    "seed": { "type": "integer" }
+  }
+}

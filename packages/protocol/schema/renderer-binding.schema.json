@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motion.local/protocol/schema/renderer-binding.schema.json",
+  "$comment": "B' boundary-contract IR entity 'RendererBinding'. Fields copied verbatim from docs/research/motion-mcp-arch-review/04-motion-ir-evaluation.md §5. document.ref is an opaque content-addressed handle to a renderer-native document; Core never parses it. rendererId enum is the full ARCHITECTURE.md §5 renderer-scope set (including DEFER/REJECT placeholders); v1 write restrictions are enforced later, not here.",
+  "title": "RendererBinding",
+  "description": "Binds a shot to one renderer and to the content-addressed handle of that renderer's native document, plus optional determinism hints.",
+  "type": "object",
+  "required": ["rendererId", "document"],
+  "additionalProperties": false,
+  "properties": {
+    "rendererId": {
+      "type": "string",
+      "enum": ["remotion", "hyperframes", "canvas", "svg", "three", "blender", "manim", "ffmpeg"]
+    },
+    "document": {
+      "description": "Renderer-native document handle. 'kind' is a renderer-defined label; 'ref' is opaque to Core.",
+      "type": "object",
+      "required": ["kind", "ref"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "type": "string", "minLength": 1 },
+        "ref": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      }
+    },
+    "deterministic": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seed": { "type": "integer" },
+        "glBackend": { "type": "string", "enum": ["angle", "swiftshader"] }
+      }
+    }
+  }
+}

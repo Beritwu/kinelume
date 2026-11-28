@@ -1,0 +1,12 @@
+{
+  "component": "content.chart",
+  "params": {
+    "width": 1280,
+    "height": 720,
+    "chartType": "line",
+    "series": [
+      { "name": "Requests", "values": [12, 30, 45, 61, 58, 72] }
+    ],
+    "axis": { "xLabel": "Week", "yLabel": "Requests k", "min": 0, "max": 80 }
+  }
+}

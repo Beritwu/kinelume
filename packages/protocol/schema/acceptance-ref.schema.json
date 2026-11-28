@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motion.local/protocol/schema/acceptance-ref.schema.json",
+  "$comment": "B' boundary-contract IR entity 'AcceptanceRef'. Fields copied verbatim from docs/research/motion-mcp-arch-review/04-motion-ir-evaluation.md §5. Acceptance is reference-only: no expression/body/code field is permitted; additionalProperties:false is what enforces that (04 §2.4, §8 condition 3).",
+  "title": "AcceptanceRef",
+  "description": "An external reference to an independent verifier spec. It never embeds verification logic.",
+  "type": "object",
+  "required": ["specId"],
+  "additionalProperties": false,
+  "properties": {
+    "specId": { "type": "string", "minLength": 1 },
+    "params": { "type": "object" }
+  }
+}

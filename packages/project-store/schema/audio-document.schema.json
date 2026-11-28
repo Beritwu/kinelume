@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motion.local/project-store/schema/audio-document.schema.json",
+  "$comment": "FP23-audio-document-model: the AudioDocument boundary-contract document (the ninth entity; ACR-FACTORY-FP23-001 section 6). Time is frame-domain integers consistent with Shot (approval condition: 'time is represented in frames, consistent with Shot'); no floating seconds. Clip sources are content-addressed references (sha256) to asset bytes stored in CAS, never inline bytes (AI-10) and never an expression string (I-9). This schema is the language-neutral contract; the authoritative runtime validator is packages/project-store/src/audio/model.ts (AI-05).",
+  "title": "AudioDocument",
+  "description": "Revisioned, CAS-addressed audio intent: an ordered set of tracks, each an ordered set of clips that reference asset bytes stored in CAS. It records what audio should exist and when; it does not mix, mux, measure, synthesize speech or carry captions (FP24/FP25/FP34).",
+  "type": "object",
+  "required": ["schemaVersion", "tracks"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "description": "AudioDocument schema version. Frozen starting value \"0.1\".",
+      "type": "string",
+      "const": "0.1"
+    },
+    "tracks": {
+      "description": "Ordered audio tracks.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/track" }
+    }
+  },
+  "$defs": {
+    "track": {
+      "type": "object",
+      "required": ["id", "kind", "clips"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "description": "Track identity, unique within the document.",
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "description": "Closed track-kind set (ACR-FACTORY-FP23-001 section 8).",
+          "type": "string",
+          "enum": ["narration", "music", "effect"]
+        },
+        "clips": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/clip" }
+        }
+      }
+    },
+    "clip": {
+      "type": "object",
+      "required": ["sourceRef", "startFrame", "durationInFrames", "gain"],
+      "additionalProperties": false,
+      "properties": {
+        "sourceRef": {
+          "description": "Content address (sha256:<64 lowercase hex>) of the source asset bytes in CAS. Never inline bytes.",
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "startFrame": {
+          "description": "Clip start on the frame grid (>= 0).",
+          "type": "integer",
+          "minimum": 0
+        },
+        "durationInFrames": {
+          "description": "Clip duration in frames (> 0).",
+          "type": "integer",
+          "minimum": 1
+        },
+        "gain": {
+          "description": "Linear clip gain (>= 0).",
+          "type": "number",
+          "minimum": 0
+        },
+        "fade": {
+          "description": "Optional linear fade windows in frames.",
+          "$ref": "#/$defs/fade"
+        }
+      }
+    },
+    "fade": {
+      "type": "object",
+      "required": ["fadeInFrames", "fadeOutFrames"],
+      "additionalProperties": false,
+      "properties": {
+        "fadeInFrames": { "type": "integer", "minimum": 0 },
+        "fadeOutFrames": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "@motion/renderer-blender",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./blender-adapter": {
+      "types": "./src/blender-adapter.ts",
+      "default": "./src/blender-adapter.ts"
+    },
+    "./blender-engine": {
+      "types": "./src/blender-engine.ts",
+      "default": "./src/blender-engine.ts"
+    },
+    "./camera-rig": {
+      "types": "./src/camera-rig.ts",
+      "default": "./src/camera-rig.ts"
+    },
+    "./contracts": {
+      "types": "./src/contracts.ts",
+      "default": "./src/contracts.ts"
+    },
+    "./errors": {
+      "types": "./src/errors.ts",
+      "default": "./src/errors.ts"
+    },
+    "./hash": {
+      "types": "./src/hash.ts",
+      "default": "./src/hash.ts"
+    },
+    "./output-path-lock": {
+      "types": "./src/output-path-lock.ts",
+      "default": "./src/output-path-lock.ts"
+    },
+    "./png": {
+      "types": "./src/png.ts",
+      "default": "./src/png.ts"
+    },
+    "./temp-cleanup": {
+      "types": "./src/temp-cleanup.ts",
+      "default": "./src/temp-cleanup.ts"
+    },
+    "./v2-stage-packs": {
+      "types": "./src/v2-stage-packs.ts",
+      "default": "./src/v2-stage-packs.ts"
+    }
+  },
+  "dependencies": {
+    "@motion/browser-runtime": "workspace:*",
+    "@motion/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.1"
+  }
+}

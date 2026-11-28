@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motion.local/protocol/schema/project.schema.json",
+  "$comment": "B' boundary-contract IR entity 'Project'. Fields copied verbatim from docs/research/motion-mcp-arch-review/04-motion-ir-evaluation.md §5 (see also docs/construction/ARCHITECTURE.md §4). schemaVersion is decoupled from any Renderer API version (04 §8 condition 4).",
+  "title": "Project",
+  "description": "Root boundary-contract document: which shots exist, how long each is, which assets are referenced, which renderer native documents back them, which typed capabilities are invoked, and which acceptance specs apply. It does not describe how any object looks at frame t.",
+  "type": "object",
+  "required": ["schemaVersion", "id", "composition", "seed", "assets", "shots"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "description": "IR schema version. Frozen starting value \"0.1\"; breaking field changes must increment it and ship a migration (low-frequency promise, 04 §8 condition 4).",
+      "type": "string",
+      "const": "0.1"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "composition": {
+      "description": "Frame-domain composition. durationInFrames is authoritative; fps defines t = frame / fps.",
+      "type": "object",
+      "required": ["width", "height", "fps", "durationInFrames"],
+      "additionalProperties": false,
+      "properties": {
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 },
+        "fps": { "type": "number", "exclusiveMinimum": 0 },
+        "durationInFrames": { "type": "integer", "minimum": 1 },
+        "background": { "type": "string" }
+      }
+    },
+    "seed": {
+      "description": "Global default deterministic seed. Declared only at contract level; runtime enforcement that draw code must not use Math.random() belongs to later nodes.",
+      "type": "integer"
+    },
+    "assets": {
+      "type": "array",
+      "items": { "$ref": "https://motion.local/protocol/schema/asset.schema.json" }
+    },
+    "shots": {
+      "description": "Ordered shot list. Order is expressed by each Shot's numeric 'order' field.",
+      "type": "array",
+      "items": { "$ref": "https://motion.local/protocol/schema/shot.schema.json" }
+    }
+  }
+}

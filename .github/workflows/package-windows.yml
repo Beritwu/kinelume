@@ -1,0 +1,157 @@
+name: Package Windows MCPB
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "packaging/manifest.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: windows-mcpb-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: windows-2025
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      NODE_VERSION: "24.22.3"
+      # Node's signed list at https://nodejs.org/en/blog/release/v24.22.3
+      NODE_ZIP_SHA256: e612af99f626ab415ea225af6bce5c971feb448cb5cae250bb1c3fa50c5f7d9f
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Identify version and any prior release
+        id: version
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("node:fs");
+            const { spawnSync } = require("node:child_process");
+            const { version } = JSON.parse(fs.readFileSync("packaging/manifest.json", "utf8"));
+            if (typeof version !== "string" || !/^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/.test(version)) {
+              throw new Error("The Windows release needs a stable manifest version (X.Y.Z)");
+            }
+            const tag = "v" + version;
+            const filename = "kinelume-" + version + "-windows-x64.mcpb";
+            core.setOutput("tag", tag);
+            core.setOutput("version", version);
+            core.setOutput("file", filename);
+            const ref = spawnSync("git", ["rev-parse", "--quiet", "--verify", "refs/tags/" + tag + "^{commit}"], { encoding: "utf8" });
+            if (ref.status !== 0 && ref.status !== 1) throw new Error(ref.stderr || "Could not resolve tag");
+            if (ref.status === 0 && ref.stdout.trim() !== context.sha) {
+              throw new Error(tag + " belongs to another commit. Bump the manifest version to release this commit.");
+            }
+            let release;
+            for await (const page of github.paginate.iterator(github.rest.repos.listReleases, { ...context.repo, per_page: 100 })) {
+              release = page.data.find(candidate => candidate.tag_name === tag);
+              if (release) break;
+            }
+            if (release?.draft && release.target_commitish !== context.sha) {
+              throw new Error("The existing release draft was not created for this commit");
+            }
+            if (release && !release.draft) {
+              if (ref.status !== 0 || ![filename, "SHA256SUMS.txt"].every(name =>
+                release.assets.some(asset => asset.name === name && asset.state === "uploaded"))) {
+                throw new Error("The published release has an unexpected tag or missing assets");
+              }
+              await core.summary.addLink("Download the existing release", release.html_url).write();
+              core.setOutput("build", "false");
+            } else {
+              core.setOutput("build", "true");
+              core.setOutput("draft", release ? "true" : "false");
+            }
+
+      - name: Download and verify the distributable Node runtime
+        if: steps.version.outputs.build == 'true'
+        run: |
+          $name = "node-v$env:NODE_VERSION-win-x64"
+          $archive = Join-Path $env:RUNNER_TEMP "$name.zip"
+          Invoke-WebRequest "https://nodejs.org/dist/v$env:NODE_VERSION/$name.zip" -OutFile $archive -MaximumRetryCount 3
+          if ((Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash -ne $env:NODE_ZIP_SHA256) {
+            throw "Official Node distribution SHA-256 mismatch"
+          }
+          Expand-Archive -LiteralPath $archive -DestinationPath $env:RUNNER_TEMP
+          $runtime = Join-Path $env:RUNNER_TEMP $name
+          "VM_NODE_DIR=$runtime" >> $env:GITHUB_ENV
+          $runtime >> $env:GITHUB_PATH
+
+      - name: Install the workspace-pinned pnpm
+        if: steps.version.outputs.build == 'true'
+        uses: pnpm/action-setup@v4
+
+      - name: Install locked workspace dependencies
+        if: steps.version.outputs.build == 'true'
+        run: pnpm install --frozen-lockfile
+
+      - name: Set up Python for the media tools and packager
+        if: steps.version.outputs.build == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          architecture: x64
+
+      - name: Package the Windows server and media runtime
+        if: steps.version.outputs.build == 'true'
+        env:
+          PACKAGE_VERSION: ${{ steps.version.outputs.version }}
+          PACKAGE_FILE: ${{ steps.version.outputs.file }}
+        run: |
+          $media = New-Item -ItemType Directory -Path (Join-Path $env:RUNNER_TEMP "video-master-media")
+          $dist = New-Item -ItemType Directory -Path (Join-Path $env:RUNNER_TEMP "video-master-dist")
+          $archive = Join-Path $dist.FullName $env:PACKAGE_FILE
+          $python = (Get-Command python -CommandType Application | Select-Object -First 1).Source
+          pwsh -File packaging/prepare-media.ps1 -OutputDirectory $media.FullName -Python $python
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          & $python packaging/build-windows.py --version $env:PACKAGE_VERSION --output $archive --media-dir $media.FullName --node-dir $env:VM_NODE_DIR
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $size = (Get-Item -LiteralPath $archive).Length
+          if ($size -le 0 -or $size -ge 2GB) { throw "MCPB size $size is outside the GitHub release asset limits" }
+          $hash = (Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  $env:PACKAGE_FILE" | Set-Content (Join-Path $dist.FullName "SHA256SUMS.txt") -Encoding ascii
+          "VM_DIST_DIR=$($dist.FullName)" >> $env:GITHUB_ENV
+
+      - name: Publish the bundle and checksum to GitHub Releases
+        if: steps.version.outputs.build == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.tag }}
+          PACKAGE_FILE: ${{ steps.version.outputs.file }}
+          RESUME_DRAFT: ${{ steps.version.outputs.draft }}
+        run: |
+          $notes = Join-Path $env:RUNNER_TEMP "video-master-release-notes.md"
+          @'
+          **Windows x64** · 下载本页的 MCPB，使用支持 MCPB 的桌面客户端安装。可用 PowerShell 的 `Get-FileHash -Algorithm SHA256` 与附件 `SHA256SUMS.txt` 核对文件。
+
+          **手动安装**　将 MCPB 作为 ZIP 解压。包内 `INSTALL.md` 有完整配置步骤。给支持 stdio MCP 的客户端设置如下路径，将 `<安装目录>` 换成解压后的绝对路径。
+
+          - command 为 `<安装目录>\runtime\node.exe`
+          - args 依次为 `--experimental-transform-types` 和 `<安装目录>\server\launch.cjs`
+
+          默认工程数据保存在 `%LOCALAPPDATA%\VideoMaster\data`。
+          '@ | Set-Content -LiteralPath $notes -Encoding utf8NoBOM
+          if ($env:RESUME_DRAFT -ne "true") {
+            gh release create $env:TAG --draft --target $env:GITHUB_SHA --title "kinelume · 映律 $env:TAG for Windows x64" --notes-file $notes
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          }
+          $draft = gh release view $env:TAG --json isDraft,targetCommitish | ConvertFrom-Json
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          if (-not $draft.isDraft -or $draft.targetCommitish -ne $env:GITHUB_SHA) {
+            throw "Refusing to replace assets outside this commit's unpublished draft"
+          }
+          gh release upload $env:TAG (Join-Path $env:VM_DIST_DIR $env:PACKAGE_FILE) (Join-Path $env:VM_DIST_DIR "SHA256SUMS.txt") --clobber
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          gh release edit $env:TAG --draft=false
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          gh release view $env:TAG --json url --jq .url >> $env:GITHUB_STEP_SUMMARY

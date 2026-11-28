@@ -1,0 +1,5 @@
+Reserved seam location — intentionally empty in N01-04.
+This directory marks the future `Codec` binarization seam (ARCHITECTURE.md §1, §8;
+AI-05). Binarization is a v1 DEFER item: no encoding/decoding logic is implemented
+here and none may be added by N01 nodes. The seam exists so downstream packages can
+later depend on a stable import path without a directory reorganization.

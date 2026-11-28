@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motion.local/project-store/schema/caption-track.schema.json",
+  "$comment": "FP25-caption-track: the CaptionTrack boundary-contract document (a separate boundary document beside FP23's AudioDocument; ACR-FACTORY-FP25-001 section 6). Time is frame-domain integers consistent with Shot (AI-06); no floating seconds. Exactly ONE language per document in v1 (a BCP 47 tag). Cue text is plain text: control characters, tag-like sequences and the cue terminator '-->' are rejected on input; a bare '<'/'&' is escaped on output (I-6). Word-level timing is optional and never fabricated when absent. This schema is the language-neutral contract; the authoritative runtime validator is packages/project-store/src/caption/model.ts (AI-05).",
+  "title": "CaptionTrack",
+  "description": "Revisioned, CAS-addressed caption intent: one language and an ordered set of cues, each a half-open frame range with a plain-text body and optional word timings. It records what captions should exist and when; it does not perform speech recognition, alignment or TTS (FP34 and later).",
+  "type": "object",
+  "required": ["schemaVersion", "language", "cues"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "description": "CaptionTrack schema version. Frozen starting value \"0.1\".",
+      "type": "string",
+      "const": "0.1"
+    },
+    "language": {
+      "description": "BCP 47 language tag of the single language this track carries (e.g. \"en\", \"zh-CN\").",
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*$"
+    },
+    "cues": {
+      "description": "Ordered, non-overlapping subtitle cues.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/cue" }
+    }
+  },
+  "$defs": {
+    "cue": {
+      "type": "object",
+      "required": ["startFrame", "endFrame", "text"],
+      "additionalProperties": false,
+      "properties": {
+        "startFrame": {
+          "description": "Cue start on the frame grid (>= 0).",
+          "type": "integer",
+          "minimum": 0
+        },
+        "endFrame": {
+          "description": "Cue end (exclusive) on the frame grid; must be strictly greater than startFrame.",
+          "type": "integer",
+          "minimum": 1
+        },
+        "text": {
+          "description": "Plain-text cue body. Never markup; a bare '<'/'&' is escaped on output (I-6).",
+          "type": "string",
+          "minLength": 1
+        },
+        "words": {
+          "description": "Optional word-level timings within this cue; absent means absent, never fabricated.",
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/word" }
+        }
+      }
+    },
+    "word": {
+      "type": "object",
+      "required": ["text", "startFrame", "endFrame"],
+      "additionalProperties": false,
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "startFrame": { "type": "integer", "minimum": 0 },
+        "endFrame": { "type": "integer", "minimum": 1 }
+      }
+    }
+  }
+}

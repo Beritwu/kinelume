@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug @motion/mcp-server (stdio)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "--experimental-transform-types",
+        "--import",
+        "./e2e/repair-path/register-ts-loader.mjs"
+      ],
+      "program": "${workspaceFolder}/apps/mcp-server/src/main.ts",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Debug MCP Smoke Probe",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "program": "${workspaceFolder}/scripts/dev-mcp-smoke.mjs",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Vitest: Current File",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "program": "${workspaceFolder}/node_modules/vitest/vitest.mjs",
+      "args": ["run", "${relativeFile}"],
+      "smartStep": true,
+      "console": "integratedTerminal"
+    }
+  ]
+}

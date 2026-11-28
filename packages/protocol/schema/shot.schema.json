@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motion.local/protocol/schema/shot.schema.json",
+  "$comment": "B' boundary-contract IR entity 'Shot'. Fields copied verbatim from docs/research/motion-mcp-arch-review/04-motion-ir-evaluation.md §5. escapeHatch is a single object (at most one); acceptance is required but may be an empty array. Time is frame-domain only, never seconds / wall clock.",
+  "title": "Shot",
+  "description": "One ordered segment of the composition: its frame-domain span, the renderer binding that backs it, typed capability invocations, at most one typed escape hatch, and external acceptance references.",
+  "type": "object",
+  "required": ["id", "order", "time", "renderer", "acceptance"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "order": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "time": {
+      "type": "object",
+      "required": ["startFrame", "durationInFrames"],
+      "additionalProperties": false,
+      "properties": {
+        "startFrame": { "type": "integer", "minimum": 0 },
+        "durationInFrames": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "renderer": { "$ref": "https://motion.local/protocol/schema/renderer-binding.schema.json" },
+    "capability": {
+      "type": "array",
+      "items": { "$ref": "https://motion.local/protocol/schema/capability-invocation.schema.json" }
+    },
+    "escapeHatch": {
+      "description": "At most one typed escape hatch per shot (single object, not an array), with no inline code.",
+      "$ref": "https://motion.local/protocol/schema/escape-hatch.schema.json"
+    },
+    "acceptance": {
+      "description": "External acceptance-spec references. Required field; an empty array is a legal state.",
+      "type": "array",
+      "items": { "$ref": "https://motion.local/protocol/schema/acceptance-ref.schema.json" }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "parentRev": { "type": "string" },
+        "parentShotRev": { "type": "string" }
+      }
+    },
+    "libraryBindingRef": {
+      "$comment": "S4 (VM-REQ-RUNTIME-ASSET-SEPARATION-001 A06/A07): the sha256 CAS address of the immutable canonical library binding document listing every active application group (pin, provenance, dependency lock, parameter overrides, instance ids). Part of the canonical snapshot, so distinct source/lock facts produce distinct revisions. Written only by the atomic library-application entry.",
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "styleBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["packId"],
+      "properties": {
+        "packId": { "type": "string", "minLength": 1 },
+        "template": { "enum": ["intro", "outro"] },
+        "brand": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name"],
+          "properties": {
+            "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+            "palette": {
+              "type": "object",
+              "additionalProperties": false,
+              "patternProperties": {
+                "^(background|surface|primary|secondary|accent|text)$": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                }
+              }
+            },
+            "logoAssetHash": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+            "fontAssetHash": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" }
+          }
+        }
+      }
+    },
+    "transitionOut": {
+      "$comment": "ACR-FACTORY-FP26-001 (APPROVED 2026-10-15) owner decisions (a)-(c): a cross-shot boundary field on the OUTGOING shot, NOT a ninth entity; the kind set is NEW names distinct from the in-shot transition capability vocabulary; overlapFrames is the only legal (integer, >= 1) overlap.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["toShotId", "kind", "overlapFrames"],
+      "properties": {
+        "toShotId": { "type": "string", "minLength": 1 },
+        "kind": { "type": "string", "enum": ["crossfade", "push-left", "whip-pan"] },
+        "overlapFrames": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "sourceAssets": {
+      "$comment": "ACR-FACTORY-FP29-001 (APPROVED 2026-10-16) §6 item 5/8: an ADDITIVE optional Shot->media binding. Each entry names an admitted asset of the project and an optional integer-frame reference window inside the media (validated against the measured media duration). Absent is legal for a Shot that binds no media; no role slot and no clip/timeline-window field (ACR-FACTORY-FP26-001). Persisted via bindShotMedia; NOT exposed through the frozen create_shot/update_shot patch schemas.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["assetRef"],
+        "properties": {
+          "assetRef": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+          "interval": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["startFrame", "durationInFrames"],
+            "properties": {
+              "startFrame": { "type": "integer", "minimum": 0 },
+              "durationInFrames": { "type": "integer", "minimum": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "filmId": "software-promo",
+  "title": "Frosted-glass software promo",
+  "fps": 12,
+  "frameCount": 8,
+  "durationSec": 0.6666666666666666,
+  "width": 160,
+  "height": 90,
+  "shots": [
+    {
+      "shotId": "shot-1",
+      "description": "Blender 4.2.9 frosted-glass plate (frames 0-2) + Shorthand Macro DSL (frames 3-7)",
+      "renderers": [
+        "blender-cycles",
+        "native-chrome-cdp"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "renderer": "blender-cycles",
+      "sha256": "sha256:0912c72d0e84fa48ad8f4ce11c3aba20530be2ed1b98a6448afb3bbb3ce4b82e"
+    },
+    {
+      "index": 1,
+      "renderer": "blender-cycles",
+      "sha256": "sha256:37787531bbbbd238c76e272b1935bf6d777bc0111d0937a9d5687d7daee2d9a7"
+    },
+    {
+      "index": 2,
+      "renderer": "blender-cycles",
+      "sha256": "sha256:4a2ca93d3023a9ba89eacf5b360d65300f1ea8c14bd0c65c5efc1907182d3cb0"
+    },
+    {
+      "index": 3,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:03074f0bc0a15004173b184fdc4465d938fca12823a82129c318637b8c1f5f76"
+    },
+    {
+      "index": 4,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:14f333a6fda41d56c75faccdb89daf49c25e066f1a5cadda1d5fdba07107230c"
+    },
+    {
+      "index": 5,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:e431d87a0ea34d63abe6b23cc3023e13ae026bfaedd3ea939b2de0539ccd0541"
+    },
+    {
+      "index": 6,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:a203d87693638e8c4a97d30a00e074f1af112961afa01e903d2365e445f1b94e"
+    },
+    {
+      "index": 7,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:989ecdfe831acffcc7f98b58a8a9ac7143a43e5b6afdf7e13d2ad4dceebe874e"
+    }
+  ]
+}

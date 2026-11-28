@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motion.local/protocol/schema/easing.schema.json",
+  "$comment": "B' boundary-contract IR entity 'Easing'. Fields copied verbatim from docs/research/motion-mcp-arch-review/04-motion-ir-evaluation.md §5. Conditional rule enforced with if/then: params exists only for type=\"cubicBezier\" and then must have exactly 4 numbers.",
+  "title": "Easing",
+  "description": "Frozen minimal easing enumeration. cubicBezier is the only type that carries params (4 numbers).",
+  "type": "object",
+  "required": ["type"],
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": ["linear", "easeIn", "easeOut", "easeInOut", "spring", "backOut", "elasticOut", "cubicBezier"]
+    },
+    "params": {
+      "description": "Only valid for type=\"cubicBezier\"; then required and exactly 4 numbers.",
+      "type": "array",
+      "items": { "type": "number" }
+    }
+  },
+  "if": {
+    "properties": { "type": { "const": "cubicBezier" } },
+    "required": ["type"]
+  },
+  "then": {
+    "required": ["params"],
+    "properties": {
+      "params": {
+        "type": "array",
+        "items": { "type": "number" },
+        "minItems": 4,
+        "maxItems": 4
+      }
+    }
+  }
+}

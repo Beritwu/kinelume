@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motion.local/protocol/schema/asset.schema.json",
+  "$comment": "B' boundary-contract IR entity 'Asset'. Fields copied verbatim from docs/research/motion-mcp-arch-review/04-motion-ir-evaluation.md §5. Content-addressed id; bytes are never stored inline (no base64 / inline byte field is permitted).",
+  "title": "Asset",
+  "description": "A reference to external media. It points at content, it is not a container for it.",
+  "type": "object",
+  "required": ["id", "kind"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Content-addressed handle. sha256:<64 lowercase hex>.",
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "kind": {
+      "type": "string",
+      "enum": ["image", "video", "audio", "font", "svg", "model", "lottie"]
+    },
+    "uri": {
+      "type": "string"
+    },
+    "meta": {
+      "description": "Open renderer-agnostic metadata sub-object. Known keys are declared for documentation, but additional renderer-specific keys are permitted. It is metadata, not an inline motion model.",
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "width": { "type": "integer" },
+        "height": { "type": "integer" },
+        "durationFrames": { "type": "integer" }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+// ACR-SCENE-STUDIO-001: Single browser-safe bridge from scene-studio to motion-scene.
+export {
+  MOTION_SCENE_ID_PATTERN,
+  MEDIA_TICKS_PER_FRAME,
+  mediaDuration,
+  mediaSourceTick,
+  MOTION_SCENE_LIMITS,
+  MotionSceneError,
+  bezierSegment1D,
+  canonicalizeSceneJson,
+  evaluate,
+  evaluateTrack,
+  solveBezierU,
+  springProgress,
+  validateMotionSceneValue,
+} from "../motion-scene/index.js";
+export type {
+  MotionScene,
+  RenderTree,
+  RenderedNode,
+  SceneBezierHandles,
+  SceneComposition,
+  SceneMediaSource,
+  SceneEffect,
+  SceneInterpolation,
+  SceneKeyframe,
+  SceneLayer,
+  SceneMatrix,
+  SceneSpring,
+  SceneTrack,
+  SceneTransform,
+  SceneVector,
+} from "../motion-scene/index.js";

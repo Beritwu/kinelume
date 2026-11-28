@@ -1,0 +1,16 @@
+{
+  "component": "content.architecture",
+  "params": {
+    "width": 1280,
+    "height": 720,
+    "nodes": [
+      { "id": "client", "label": "Client", "x": 60, "y": 300, "width": 200, "height": 80 },
+      { "id": "gateway", "label": "Gateway", "x": 400, "y": 300, "width": 220, "height": 80 },
+      { "id": "core", "label": "Core", "x": 760, "y": 300, "width": 180, "height": 80 }
+    ],
+    "edges": [
+      { "from": "client", "to": "gateway", "label": "request" },
+      { "from": "gateway", "to": "core", "label": "command" }
+    ]
+  }
+}

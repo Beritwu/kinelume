@@ -1,0 +1,12 @@
+# Scoped LF line-ending rules for shell hooks, workflow scripts, and protocol specs.
+# Intentionally scoped so existing tracked files across the repo are not renormalized.
+*.sh text eol=lf
+.githooks/* text eol=lf
+scripts/**/*.py text eol=lf
+scripts/commander/**/*.mjs text eol=lf
+scripts/check-format-changed.mjs text eol=lf
+scripts/cloud/**/*.mjs text eol=lf
+scripts/cloud/**/*.txt text eol=lf
+scripts/dev-doctor.mjs text eol=lf
+scripts/dev-mcp-smoke.mjs text eol=lf
+specs/** text eol=lf

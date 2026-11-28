@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motion.local/project-store/schema/media-asset.schema.json",
+  "$comment": "FP28-asset-schema-media-cas: the extended Asset descriptor the B-prime Asset entity now persists (ACR-FACTORY-FP28-001 section 6.1). It EXTENDS the frozen packages/protocol/schema/asset.schema.json kind enum additively (image/video/audio/font/svg/model/lottie plus texture/brand/reference/data) and adds a source token, declared license/attribution (the gate is FP29, which this schema does not enforce) and a schemaHash for data assets. It is the language-neutral contract; the authoritative runtime validator is packages/project-store/src/media/asset-schema.ts (AI-05). Bytes are content-addressed (sha256) and never inline (AI-10).",
+  "title": "AssetDescriptor",
+  "description": "A project-scoped, content-addressed reference to admitted media bytes, with declared source and license metadata.",
+  "type": "object",
+  "required": ["id", "projectId", "kind"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Content-addressed handle (sha256:<64 lowercase hex>).",
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "projectId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "description": "Extended closed kind taxonomy (ACR-FACTORY-FP28-001 section 6.1).",
+      "type": "string",
+      "enum": [
+        "image",
+        "video",
+        "audio",
+        "font",
+        "svg",
+        "model",
+        "lottie",
+        "texture",
+        "brand",
+        "reference",
+        "data"
+      ]
+    },
+    "mediaType": {
+      "description": "Header-detected MIME type (never the extension or a client declaration). Null on a legacy pre-FP28 row.",
+      "type": ["string", "null"]
+    },
+    "sizeBytes": {
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "source": {
+      "description": "Recorded provenance. Local-file only (no network source, I-7); ref is a flat basename token, never a full path.",
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "required": ["type", "ref"],
+          "additionalProperties": false,
+          "properties": {
+            "type": { "type": "string", "const": "local-file" },
+            "ref": { "type": "string", "minLength": 1 }
+          }
+        }
+      ]
+    },
+    "license": {
+      "description": "Declared license string. Declared here only; the license gate belongs to FP29.",
+      "type": ["string", "null"]
+    },
+    "attribution": {
+      "description": "Declared attribution string. Declared here only; the attribution gate belongs to FP29.",
+      "type": ["string", "null"]
+    },
+    "schemaHash": {
+      "description": "Content address of the data schema; required for a data asset.",
+      "type": ["string", "null"],
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "meta": {
+      "description": "Open renderer-agnostic metadata sub-object (e.g. width/height for images).",
+      "type": ["object", "null"],
+      "additionalProperties": true
+    },
+    "createdAt": {
+      "type": ["string", "null"]
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "kind": { "const": "data" } }, "required": ["kind"] },
+      "then": {
+        "properties": {
+          "schemaHash": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" }
+        },
+        "required": ["schemaHash"]
+      }
+    }
+  ]
+}

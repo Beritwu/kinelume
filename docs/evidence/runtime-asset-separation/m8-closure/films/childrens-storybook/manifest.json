@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "nodeId": "CLOSURE-S3",
+  "filmId": "childrens-storybook",
+  "genre": "childrens-storybook",
+  "title": "Storybook miniature diorama with child/fox multi-rig",
+  "clock": {
+    "fps": 12,
+    "frameCount": 8,
+    "durationSec": 0.6666666666666666,
+    "width": 160,
+    "height": 90
+  },
+  "renderers": [
+    "blender-cycles",
+    "native-chrome-cdp"
+  ],
+  "shots": [
+    {
+      "shotId": "shot-1",
+      "description": "Blender storybook-miniature-diorama plate (frames 0-2) + ukiyo-e background with animal-fox/child-explorer multi-rig (frames 3-7)",
+      "renderers": [
+        "blender-cycles",
+        "native-chrome-cdp"
+      ],
+      "rigs": [
+        "child-explorer",
+        "animal-fox"
+      ]
+    }
+  ],
+  "video": {
+    "sha256": "sha256:2a641415e403b688fddf98d578916b8fbc76b8c32993aa2f2b7d33abcdb3f0b8",
+    "bytes": 25884,
+    "codec": "h264",
+    "pixFmt": "yuv420p",
+    "faststart": true,
+    "decodeVerified": true,
+    "ffprobe": {
+      "width": 160,
+      "height": 90,
+      "frameCount": 8,
+      "durationSec": 0.666667,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "hasAudio": true
+    }
+  },
+  "audio": {
+    "narration": true,
+    "bgm": true,
+    "autoDucked": true,
+    "codec": "aac",
+    "speechWindows": [
+      {
+        "startSec": 0,
+        "endSec": 0.5
+      }
+    ],
+    "duckDb": -12,
+    "releaseFrames": 2
+  },
+  "frames": [
+    {
+      "index": 0,
+      "renderer": "blender-cycles",
+      "sha256": "sha256:6f8f5fdec8cd675b267627573bfa4a1e3a5a1271c707574bd949be93b755077f"
+    },
+    {
+      "index": 1,
+      "renderer": "blender-cycles",
+      "sha256": "sha256:99a3006dc5dbc7990b681689f9ef146b46a44f598dcb106b385bd2ae1583165d"
+    },
+    {
+      "index": 2,
+      "renderer": "blender-cycles",
+      "sha256": "sha256:b6f739e6f5cacc868f099cbbde2cf1a7b6ce406e90fec7ea285558222125d4ce"
+    },
+    {
+      "index": 3,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:62f895c8e6895b4c83329123c59ae181b85bc26beed3b64027d30df9a8ee704b"
+    },
+    {
+      "index": 4,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:69a29cd66a07bfe49a819f3c767328f8e5ba50e36a57973eab89b5db50c42683"
+    },
+    {
+      "index": 5,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:abf06f133f783dae5a7c25cf82b1bdcddd46d3a68e76c96a4fad78b39c43bebe"
+    },
+    {
+      "index": 6,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:85ad1464f330565a71423624e8ff39d61374f59100591ecdc837085239d3ed6e"
+    },
+    {
+      "index": 7,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:27a078602384be04e059167ee7cebd2262cf71a2b01ea7631b828aa73b5dc353"
+    }
+  ],
+  "cas": {
+    "mp4": "sha256:2a641415e403b688fddf98d578916b8fbc76b8c32993aa2f2b7d33abcdb3f0b8"
+  },
+  "evidence": {
+    "output": "output.mp4",
+    "contactSheet": "contact-sheet.png",
+    "keyframeStart": "keyframe-start.png",
+    "keyframeEnd": "keyframe-end.png",
+    "ffprobe": "ffprobe.json",
+    "timeline": "timeline.json",
+    "renderLog": "render-log.json"
+  }
+}

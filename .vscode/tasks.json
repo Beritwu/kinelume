@@ -1,0 +1,53 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Verify All (lint + typecheck + test + boundaries)",
+      "type": "shell",
+      "command": "pnpm run verify",
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$tsc",
+        "$eslint-stylish"
+      ]
+    },
+    {
+      "label": "Typecheck All (--no-bail)",
+      "type": "shell",
+      "command": "pnpm run typecheck:all",
+      "group": "build",
+      "problemMatcher": [
+        "$tsc"
+      ]
+    },
+    {
+      "label": "Lint Workspace",
+      "type": "shell",
+      "command": "pnpm run lint",
+      "problemMatcher": [
+        "$eslint-stylish"
+      ]
+    },
+    {
+      "label": "Format Changed (Write)",
+      "type": "shell",
+      "command": "pnpm run format:changed:write",
+      "problemMatcher": []
+    },
+    {
+      "label": "Dev Environment Doctor",
+      "type": "shell",
+      "command": "pnpm run dev:doctor",
+      "problemMatcher": []
+    },
+    {
+      "label": "MCP Server Smoke Test",
+      "type": "shell",
+      "command": "pnpm run mcp:smoke",
+      "problemMatcher": []
+    }
+  ]
+}

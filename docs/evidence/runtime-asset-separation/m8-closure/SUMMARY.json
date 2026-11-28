@@ -1,0 +1,1546 @@
+{
+  "schemaVersion": 1,
+  "nodeId": "CLOSURE-S3",
+  "generatedAt": "2026-11-28T16:28:38.139Z",
+  "repositories": {
+    "video-master-src": {
+      "head": "ac7aa1258ced7f92e9e9c5990a35ca655bdf9af9",
+      "dirty": true,
+      "workingTreeFiles": [
+        ".github/workflows/ci.yml",
+        ".prettierignore",
+        "docs/evidence/runtime-asset-separation/m8-closure/REPORT.md",
+        "docs/evidence/runtime-asset-separation/m8-closure/SUMMARY.json",
+        "e2e/m8-four-films/four-films.integration.test.ts",
+        "e2e/repair-path/bootstrap.ts",
+        "e2e/repair-path/run.ts",
+        "package.json",
+        "packages/core/src/style-pack/catalog.ts",
+        "scripts/ci/setup-render-stack.sh",
+        "scripts/run-m8-evidence.mjs",
+        "docs/construction/VM-ECOSYSTEM-V2/CLOSURE-S3-ci-and-four-complete-mp4s.md",
+        "docs/evidence/runtime-asset-separation/m8-closure/cas/",
+        "docs/evidence/runtime-asset-separation/m8-closure/films/",
+        "scripts/ci/verify-workspace.sh"
+      ],
+      "note": "HEAD is the pre-CLOSURE-S3 baseline; the CLOSURE-S3 changes are intentionally left uncommitted in the working tree for Commander cross-audit."
+    },
+    "video-master-assets": {
+      "dir": "/home/ctyun/文档/video-master-assets",
+      "head": "f2632af28be772ec53422d3fe568db8aaac9927b",
+      "available": true
+    }
+  },
+  "toolchain": {
+    "node": "v22.23.5",
+    "chrome": {
+      "binary": "/usr/bin/google-chrome",
+      "version": "Google Chrome 147.0.7727.116"
+    },
+    "blender": {
+      "binary": "/home/ctyun/.local/bin/blender",
+      "version": "Blender 4.2.9 LTS"
+    },
+    "ffmpeg": "ffmpeg",
+    "ffprobe": "ffprobe",
+    "renderers": {
+      "native": "native-chrome-cdp",
+      "blender": "blender-cycles"
+    }
+  },
+  "renderEvidence": {
+    "seed": 8101,
+    "films": [
+      {
+        "id": "software-promo",
+        "genre": "software-promo",
+        "renderers": [
+          "blender-cycles",
+          "native-chrome-cdp"
+        ],
+        "frames": [
+          {
+            "frame": 0,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:0912c72d0e84fa48ad8f4ce11c3aba20530be2ed1b98a6448afb3bbb3ce4b82e",
+            "uniqueColors": 1972,
+            "luminanceSpan": 255,
+            "colorType": 6,
+            "renderer": "blender-cycles"
+          },
+          {
+            "frame": 12,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:394cdaf34802340c655ca078cedc6f1f996743bb1a633b70386e81f154dd05b9",
+            "uniqueColors": 2937,
+            "luminanceSpan": 218.92,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 12,
+            "width": 90,
+            "height": 160,
+            "sha256": "sha256:07c41c903ed9d1d9feea6f64895a91403bf6712c2d30a9c0ed7d6018fed2b235",
+            "uniqueColors": 3056,
+            "luminanceSpan": 219,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 0,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:0912c72d0e84fa48ad8f4ce11c3aba20530be2ed1b98a6448afb3bbb3ce4b82e",
+            "uniqueColors": 1972,
+            "luminanceSpan": 255,
+            "renderer": "blender-cycles"
+          },
+          {
+            "frame": 1,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:37787531bbbbd238c76e272b1935bf6d777bc0111d0937a9d5687d7daee2d9a7",
+            "uniqueColors": 2004,
+            "luminanceSpan": 255,
+            "renderer": "blender-cycles"
+          },
+          {
+            "frame": 2,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:4a2ca93d3023a9ba89eacf5b360d65300f1ea8c14bd0c65c5efc1907182d3cb0",
+            "uniqueColors": 2083,
+            "luminanceSpan": 255,
+            "renderer": "blender-cycles"
+          },
+          {
+            "frame": 3,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:03074f0bc0a15004173b184fdc4465d938fca12823a82129c318637b8c1f5f76",
+            "uniqueColors": 2842,
+            "luminanceSpan": 183.12,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 4,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:14f333a6fda41d56c75faccdb89daf49c25e066f1a5cadda1d5fdba07107230c",
+            "uniqueColors": 2933,
+            "luminanceSpan": 195.07,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 5,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:e431d87a0ea34d63abe6b23cc3023e13ae026bfaedd3ea939b2de0539ccd0541",
+            "uniqueColors": 2997,
+            "luminanceSpan": 210.86,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 6,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:a203d87693638e8c4a97d30a00e074f1af112961afa01e903d2365e445f1b94e",
+            "uniqueColors": 2974,
+            "luminanceSpan": 218.07,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 7,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:989ecdfe831acffcc7f98b58a8a9ac7143a43e5b6afdf7e13d2ad4dceebe874e",
+            "uniqueColors": 2973,
+            "luminanceSpan": 220.36,
+            "renderer": "native-chrome-cdp"
+          }
+        ]
+      },
+      {
+        "id": "tech-tutorial",
+        "genre": "tech-tutorial",
+        "renderers": [
+          "native-chrome-cdp"
+        ],
+        "frames": [
+          {
+            "frame": 13,
+            "width": 240,
+            "height": 136,
+            "sha256": "sha256:b1e80817ea7db715bde946debcb69897b66d31479a9d47fd8ea7fd7a12484da5",
+            "uniqueColors": 5349,
+            "luminanceSpan": 242.92,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 31,
+            "width": 240,
+            "height": 136,
+            "sha256": "sha256:cb8e21cc7db6f6254452e7a1aef4a7a91b3b2a27b72bcad9710f19e52e2e0527",
+            "uniqueColors": 5774,
+            "luminanceSpan": 243.42,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 0,
+            "width": 240,
+            "height": 136,
+            "sha256": "sha256:6de073738068654cd972a2b5f90d09c4e4910502452bb52ff46feb7c96a35a82",
+            "uniqueColors": 4831,
+            "luminanceSpan": 217.45,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 1,
+            "width": 240,
+            "height": 136,
+            "sha256": "sha256:f9731f8b1b8b153de1ebc1b9da6b6e669dae2a5d87641ce80cb7633bd1b9cab9",
+            "uniqueColors": 5150,
+            "luminanceSpan": 220.13,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 2,
+            "width": 240,
+            "height": 136,
+            "sha256": "sha256:7032cae2bfd0851d59cc97be8dd83eeb57b337e008d98aae50c077e2c051069b",
+            "uniqueColors": 5229,
+            "luminanceSpan": 242.64,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 3,
+            "width": 240,
+            "height": 136,
+            "sha256": "sha256:f050f25cdc1c1e0a7030459fe2203f6aa826d726d0866b6a00df892807256063",
+            "uniqueColors": 5525,
+            "luminanceSpan": 242.85,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 4,
+            "width": 240,
+            "height": 136,
+            "sha256": "sha256:1be6cb4e9569dab9c631b823a82d76855a7d422239ddfd415e5677d4504d2012",
+            "uniqueColors": 5635,
+            "luminanceSpan": 243.42,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 5,
+            "width": 240,
+            "height": 136,
+            "sha256": "sha256:c876730ffb9c200b7222047b8b00ebebba46a62dfa1767da8c0bdfa0ec3384a5",
+            "uniqueColors": 5776,
+            "luminanceSpan": 243.42,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 6,
+            "width": 240,
+            "height": 136,
+            "sha256": "sha256:cefc0a8529a656adaa907aa37c91527768dd27155f25a227a8bdf081568e6d0d",
+            "uniqueColors": 5839,
+            "luminanceSpan": 243.42,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 7,
+            "width": 240,
+            "height": 136,
+            "sha256": "sha256:0c3e67b70c9a27f593e53f9d7cbe418fe18aaf5b335161ffeb2d12e782ae806b",
+            "uniqueColors": 5852,
+            "luminanceSpan": 243.42,
+            "renderer": "native-chrome-cdp"
+          }
+        ]
+      },
+      {
+        "id": "childrens-storybook",
+        "genre": "childrens-storybook",
+        "renderers": [
+          "blender-cycles",
+          "native-chrome-cdp"
+        ],
+        "frames": [
+          {
+            "frame": 0,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:6f8f5fdec8cd675b267627573bfa4a1e3a5a1271c707574bd949be93b755077f",
+            "uniqueColors": 2387,
+            "luminanceSpan": 255,
+            "colorType": 2,
+            "renderer": "blender-cycles"
+          },
+          {
+            "frame": 6,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:85ad1464f330565a71423624e8ff39d61374f59100591ecdc837085239d3ed6e",
+            "uniqueColors": 329,
+            "luminanceSpan": 211.72,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 18,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:3800f63d82655d28a2d20c1d3a29bb73f2b0068387cb6a424451570b61c72124",
+            "uniqueColors": 329,
+            "luminanceSpan": 211.72,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 0,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:6f8f5fdec8cd675b267627573bfa4a1e3a5a1271c707574bd949be93b755077f",
+            "uniqueColors": 2387,
+            "luminanceSpan": 255,
+            "renderer": "blender-cycles"
+          },
+          {
+            "frame": 1,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:99a3006dc5dbc7990b681689f9ef146b46a44f598dcb106b385bd2ae1583165d",
+            "uniqueColors": 2349,
+            "luminanceSpan": 255,
+            "renderer": "blender-cycles"
+          },
+          {
+            "frame": 2,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:b6f739e6f5cacc868f099cbbde2cf1a7b6ce406e90fec7ea285558222125d4ce",
+            "uniqueColors": 2300,
+            "luminanceSpan": 255,
+            "renderer": "blender-cycles"
+          },
+          {
+            "frame": 3,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:62f895c8e6895b4c83329123c59ae181b85bc26beed3b64027d30df9a8ee704b",
+            "uniqueColors": 313,
+            "luminanceSpan": 211.72,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 4,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:69a29cd66a07bfe49a819f3c767328f8e5ba50e36a57973eab89b5db50c42683",
+            "uniqueColors": 320,
+            "luminanceSpan": 211.72,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 5,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:abf06f133f783dae5a7c25cf82b1bdcddd46d3a68e76c96a4fad78b39c43bebe",
+            "uniqueColors": 326,
+            "luminanceSpan": 211.72,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 6,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:85ad1464f330565a71423624e8ff39d61374f59100591ecdc837085239d3ed6e",
+            "uniqueColors": 329,
+            "luminanceSpan": 211.72,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 7,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:27a078602384be04e059167ee7cebd2262cf71a2b01ea7631b828aa73b5dc353",
+            "uniqueColors": 328,
+            "luminanceSpan": 211.72,
+            "renderer": "native-chrome-cdp"
+          }
+        ]
+      },
+      {
+        "id": "continuous-story",
+        "genre": "continuous-story",
+        "renderers": [
+          "native-chrome-cdp"
+        ],
+        "frames": [
+          {
+            "frame": 6,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:310627a9296a2faae5e61bcf6e1db2660fa05b1751fb5ca1c0a016ed5adf4284",
+            "uniqueColors": 232,
+            "luminanceSpan": 196.67,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 12,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:ad0be3f55683875f3ae69be57a93c3418abeaa6dbe0c33ecb0ddd8c1e873f3f4",
+            "uniqueColors": 225,
+            "luminanceSpan": 190.52,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 0,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:93fe26324d98f3c67d9742d97cafaf891cadd159c14d48ca2a1e5161f0f9b08b",
+            "uniqueColors": 197,
+            "luminanceSpan": 191.57,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 1,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:94afe0e5a57ed747d0f1eb32d39d943ae8d6030395062a57e68d7f092c5a5b4e",
+            "uniqueColors": 212,
+            "luminanceSpan": 193.28,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 2,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:e94730c3fc0a30eb31bb1131daba8501213c197565d605da04dcfd564fe14300",
+            "uniqueColors": 224,
+            "luminanceSpan": 196.67,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 3,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:05f61261bc4eec1118409d2a7eb7450c8a594bdeb81676088e18c852127e5e8b",
+            "uniqueColors": 224,
+            "luminanceSpan": 189.24,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 4,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:6afc38f0de9dab58a107155302b6a0b8bec94c034912754c02571e9204605ce5",
+            "uniqueColors": 197,
+            "luminanceSpan": 191.57,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 5,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:94afe0e5a57ed747d0f1eb32d39d943ae8d6030395062a57e68d7f092c5a5b4e",
+            "uniqueColors": 212,
+            "luminanceSpan": 193.28,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 6,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:e94730c3fc0a30eb31bb1131daba8501213c197565d605da04dcfd564fe14300",
+            "uniqueColors": 224,
+            "luminanceSpan": 196.67,
+            "renderer": "native-chrome-cdp"
+          },
+          {
+            "frame": 7,
+            "width": 160,
+            "height": 90,
+            "sha256": "sha256:05f61261bc4eec1118409d2a7eb7450c8a594bdeb81676088e18c852127e5e8b",
+            "uniqueColors": 224,
+            "luminanceSpan": 189.24,
+            "renderer": "native-chrome-cdp"
+          }
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "software-promo",
+        "genre": "software-promo",
+        "title": "Frosted-glass software promo",
+        "width": 160,
+        "height": 90,
+        "fps": 12,
+        "frameCount": 8,
+        "durationSec": 0.666667,
+        "mp4Sha256": "sha256:a1e7e76c5f2220ee308f11f3abb7d1a475172469ee24f048cecc06bdd036bc7f",
+        "mp4Bytes": 28068,
+        "ffprobe": {
+          "width": 160,
+          "height": 90,
+          "frameCount": 8,
+          "durationSec": 0.666667,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "hasAudio": true
+        },
+        "decodeVerified": true,
+        "audio": {
+          "narration": true,
+          "bgm": true,
+          "autoDucked": true,
+          "codec": "aac"
+        },
+        "renderers": [
+          "blender-cycles",
+          "native-chrome-cdp"
+        ],
+        "frames": [
+          {
+            "index": 0,
+            "renderer": "blender-cycles",
+            "sha256": "sha256:0912c72d0e84fa48ad8f4ce11c3aba20530be2ed1b98a6448afb3bbb3ce4b82e",
+            "uniqueColors": 1972,
+            "luminanceSpan": 255
+          },
+          {
+            "index": 1,
+            "renderer": "blender-cycles",
+            "sha256": "sha256:37787531bbbbd238c76e272b1935bf6d777bc0111d0937a9d5687d7daee2d9a7",
+            "uniqueColors": 2004,
+            "luminanceSpan": 255
+          },
+          {
+            "index": 2,
+            "renderer": "blender-cycles",
+            "sha256": "sha256:4a2ca93d3023a9ba89eacf5b360d65300f1ea8c14bd0c65c5efc1907182d3cb0",
+            "uniqueColors": 2083,
+            "luminanceSpan": 255
+          },
+          {
+            "index": 3,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:03074f0bc0a15004173b184fdc4465d938fca12823a82129c318637b8c1f5f76",
+            "uniqueColors": 2842,
+            "luminanceSpan": 183.12
+          },
+          {
+            "index": 4,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:14f333a6fda41d56c75faccdb89daf49c25e066f1a5cadda1d5fdba07107230c",
+            "uniqueColors": 2933,
+            "luminanceSpan": 195.07
+          },
+          {
+            "index": 5,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:e431d87a0ea34d63abe6b23cc3023e13ae026bfaedd3ea939b2de0539ccd0541",
+            "uniqueColors": 2997,
+            "luminanceSpan": 210.86
+          },
+          {
+            "index": 6,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:a203d87693638e8c4a97d30a00e074f1af112961afa01e903d2365e445f1b94e",
+            "uniqueColors": 2974,
+            "luminanceSpan": 218.07
+          },
+          {
+            "index": 7,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:989ecdfe831acffcc7f98b58a8a9ac7143a43e5b6afdf7e13d2ad4dceebe874e",
+            "uniqueColors": 2973,
+            "luminanceSpan": 220.36
+          }
+        ],
+        "contactSheetSha256": "sha256:22fc5176152fe93be10c77e90626ca28c768686617493f4a1f2c1968d19499d9",
+        "keyframeStartSha256": "sha256:0912c72d0e84fa48ad8f4ce11c3aba20530be2ed1b98a6448afb3bbb3ce4b82e",
+        "keyframeEndSha256": "sha256:989ecdfe831acffcc7f98b58a8a9ac7143a43e5b6afdf7e13d2ad4dceebe874e",
+        "casRef": "sha256:a1e7e76c5f2220ee308f11f3abb7d1a475172469ee24f048cecc06bdd036bc7f",
+        "manifestSha256": "sha256:6d40df707f602d0909cd38b8ad4973387e05b256900ddff1dd0760dfbdf53cb0",
+        "manifestBytes": 2909,
+        "evidenceDirectory": "/home/ctyun/文档/video-master-src/docs/evidence/runtime-asset-separation/m8-closure/films/software-promo"
+      },
+      {
+        "id": "tech-tutorial",
+        "genre": "tech-tutorial",
+        "title": "CJK tech tutorial with narration + auto-ducked BGM",
+        "width": 240,
+        "height": 136,
+        "fps": 12,
+        "frameCount": 8,
+        "durationSec": 0.666667,
+        "mp4Sha256": "sha256:486b918c4fff15bdd36f2110aeff5d94d4a0e39316b8f5bc0ff0e99772732f90",
+        "mp4Bytes": 32416,
+        "ffprobe": {
+          "width": 240,
+          "height": 136,
+          "frameCount": 8,
+          "durationSec": 0.666667,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "hasAudio": true
+        },
+        "decodeVerified": true,
+        "audio": {
+          "narration": true,
+          "bgm": true,
+          "autoDucked": true,
+          "codec": "aac"
+        },
+        "renderers": [
+          "native-chrome-cdp"
+        ],
+        "frames": [
+          {
+            "index": 0,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:6de073738068654cd972a2b5f90d09c4e4910502452bb52ff46feb7c96a35a82",
+            "uniqueColors": 4831,
+            "luminanceSpan": 217.45
+          },
+          {
+            "index": 1,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:f9731f8b1b8b153de1ebc1b9da6b6e669dae2a5d87641ce80cb7633bd1b9cab9",
+            "uniqueColors": 5150,
+            "luminanceSpan": 220.13
+          },
+          {
+            "index": 2,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:7032cae2bfd0851d59cc97be8dd83eeb57b337e008d98aae50c077e2c051069b",
+            "uniqueColors": 5229,
+            "luminanceSpan": 242.64
+          },
+          {
+            "index": 3,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:f050f25cdc1c1e0a7030459fe2203f6aa826d726d0866b6a00df892807256063",
+            "uniqueColors": 5525,
+            "luminanceSpan": 242.85
+          },
+          {
+            "index": 4,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:1be6cb4e9569dab9c631b823a82d76855a7d422239ddfd415e5677d4504d2012",
+            "uniqueColors": 5635,
+            "luminanceSpan": 243.42
+          },
+          {
+            "index": 5,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:c876730ffb9c200b7222047b8b00ebebba46a62dfa1767da8c0bdfa0ec3384a5",
+            "uniqueColors": 5776,
+            "luminanceSpan": 243.42
+          },
+          {
+            "index": 6,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:cefc0a8529a656adaa907aa37c91527768dd27155f25a227a8bdf081568e6d0d",
+            "uniqueColors": 5839,
+            "luminanceSpan": 243.42
+          },
+          {
+            "index": 7,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:0c3e67b70c9a27f593e53f9d7cbe418fe18aaf5b335161ffeb2d12e782ae806b",
+            "uniqueColors": 5852,
+            "luminanceSpan": 243.42
+          }
+        ],
+        "contactSheetSha256": "sha256:d7d3ef1830822f846ba41d999e34f11fff1a3b05edee527123e8ae321c8f610c",
+        "keyframeStartSha256": "sha256:6de073738068654cd972a2b5f90d09c4e4910502452bb52ff46feb7c96a35a82",
+        "keyframeEndSha256": "sha256:0c3e67b70c9a27f593e53f9d7cbe418fe18aaf5b335161ffeb2d12e782ae806b",
+        "casRef": "sha256:486b918c4fff15bdd36f2110aeff5d94d4a0e39316b8f5bc0ff0e99772732f90",
+        "manifestSha256": "sha256:b019e2de8c7d49ae50ac29280361147f1f1be65c30f578ef2a8441ba3554a679",
+        "manifestBytes": 3023,
+        "evidenceDirectory": "/home/ctyun/文档/video-master-src/docs/evidence/runtime-asset-separation/m8-closure/films/tech-tutorial"
+      },
+      {
+        "id": "childrens-storybook",
+        "genre": "childrens-storybook",
+        "title": "Storybook miniature diorama with child/fox multi-rig",
+        "width": 160,
+        "height": 90,
+        "fps": 12,
+        "frameCount": 8,
+        "durationSec": 0.666667,
+        "mp4Sha256": "sha256:2a641415e403b688fddf98d578916b8fbc76b8c32993aa2f2b7d33abcdb3f0b8",
+        "mp4Bytes": 25884,
+        "ffprobe": {
+          "width": 160,
+          "height": 90,
+          "frameCount": 8,
+          "durationSec": 0.666667,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "hasAudio": true
+        },
+        "decodeVerified": true,
+        "audio": {
+          "narration": true,
+          "bgm": true,
+          "autoDucked": true,
+          "codec": "aac"
+        },
+        "renderers": [
+          "blender-cycles",
+          "native-chrome-cdp"
+        ],
+        "frames": [
+          {
+            "index": 0,
+            "renderer": "blender-cycles",
+            "sha256": "sha256:6f8f5fdec8cd675b267627573bfa4a1e3a5a1271c707574bd949be93b755077f",
+            "uniqueColors": 2387,
+            "luminanceSpan": 255
+          },
+          {
+            "index": 1,
+            "renderer": "blender-cycles",
+            "sha256": "sha256:99a3006dc5dbc7990b681689f9ef146b46a44f598dcb106b385bd2ae1583165d",
+            "uniqueColors": 2349,
+            "luminanceSpan": 255
+          },
+          {
+            "index": 2,
+            "renderer": "blender-cycles",
+            "sha256": "sha256:b6f739e6f5cacc868f099cbbde2cf1a7b6ce406e90fec7ea285558222125d4ce",
+            "uniqueColors": 2300,
+            "luminanceSpan": 255
+          },
+          {
+            "index": 3,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:62f895c8e6895b4c83329123c59ae181b85bc26beed3b64027d30df9a8ee704b",
+            "uniqueColors": 313,
+            "luminanceSpan": 211.72
+          },
+          {
+            "index": 4,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:69a29cd66a07bfe49a819f3c767328f8e5ba50e36a57973eab89b5db50c42683",
+            "uniqueColors": 320,
+            "luminanceSpan": 211.72
+          },
+          {
+            "index": 5,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:abf06f133f783dae5a7c25cf82b1bdcddd46d3a68e76c96a4fad78b39c43bebe",
+            "uniqueColors": 326,
+            "luminanceSpan": 211.72
+          },
+          {
+            "index": 6,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:85ad1464f330565a71423624e8ff39d61374f59100591ecdc837085239d3ed6e",
+            "uniqueColors": 329,
+            "luminanceSpan": 211.72
+          },
+          {
+            "index": 7,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:27a078602384be04e059167ee7cebd2262cf71a2b01ea7631b828aa73b5dc353",
+            "uniqueColors": 328,
+            "luminanceSpan": 211.72
+          }
+        ],
+        "contactSheetSha256": "sha256:389457099100b221ecfba004addae0182e7d9c71494946b2ddb3956a816f7e01",
+        "keyframeStartSha256": "sha256:6f8f5fdec8cd675b267627573bfa4a1e3a5a1271c707574bd949be93b755077f",
+        "keyframeEndSha256": "sha256:27a078602384be04e059167ee7cebd2262cf71a2b01ea7631b828aa73b5dc353",
+        "casRef": "sha256:2a641415e403b688fddf98d578916b8fbc76b8c32993aa2f2b7d33abcdb3f0b8",
+        "manifestSha256": "sha256:b5b1fff9682c82af608f93fae2c95eb344652b71d251ef07166d8e763b1bad66",
+        "manifestBytes": 3063,
+        "evidenceDirectory": "/home/ctyun/文档/video-master-src/docs/evidence/runtime-asset-separation/m8-closure/films/childrens-storybook"
+      },
+      {
+        "id": "continuous-story",
+        "genre": "continuous-story",
+        "title": "Two-shot continuous story with action blend",
+        "width": 160,
+        "height": 90,
+        "fps": 12,
+        "frameCount": 8,
+        "durationSec": 0.666667,
+        "mp4Sha256": "sha256:98558b2cf8c573254db1d5ccbbcddcc06ede68ba7a7e61b389122920d06dbd51",
+        "mp4Bytes": 19018,
+        "ffprobe": {
+          "width": 160,
+          "height": 90,
+          "frameCount": 8,
+          "durationSec": 0.666667,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "hasAudio": true
+        },
+        "decodeVerified": true,
+        "audio": {
+          "narration": true,
+          "bgm": true,
+          "autoDucked": true,
+          "codec": "aac"
+        },
+        "renderers": [
+          "native-chrome-cdp"
+        ],
+        "frames": [
+          {
+            "index": 0,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:93fe26324d98f3c67d9742d97cafaf891cadd159c14d48ca2a1e5161f0f9b08b",
+            "uniqueColors": 197,
+            "luminanceSpan": 191.57
+          },
+          {
+            "index": 1,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:94afe0e5a57ed747d0f1eb32d39d943ae8d6030395062a57e68d7f092c5a5b4e",
+            "uniqueColors": 212,
+            "luminanceSpan": 193.28
+          },
+          {
+            "index": 2,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:e94730c3fc0a30eb31bb1131daba8501213c197565d605da04dcfd564fe14300",
+            "uniqueColors": 224,
+            "luminanceSpan": 196.67
+          },
+          {
+            "index": 3,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:05f61261bc4eec1118409d2a7eb7450c8a594bdeb81676088e18c852127e5e8b",
+            "uniqueColors": 224,
+            "luminanceSpan": 189.24
+          },
+          {
+            "index": 4,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:6afc38f0de9dab58a107155302b6a0b8bec94c034912754c02571e9204605ce5",
+            "uniqueColors": 197,
+            "luminanceSpan": 191.57
+          },
+          {
+            "index": 5,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:94afe0e5a57ed747d0f1eb32d39d943ae8d6030395062a57e68d7f092c5a5b4e",
+            "uniqueColors": 212,
+            "luminanceSpan": 193.28
+          },
+          {
+            "index": 6,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:e94730c3fc0a30eb31bb1131daba8501213c197565d605da04dcfd564fe14300",
+            "uniqueColors": 224,
+            "luminanceSpan": 196.67
+          },
+          {
+            "index": 7,
+            "renderer": "native-chrome-cdp",
+            "sha256": "sha256:05f61261bc4eec1118409d2a7eb7450c8a594bdeb81676088e18c852127e5e8b",
+            "uniqueColors": 224,
+            "luminanceSpan": 189.24
+          }
+        ],
+        "contactSheetSha256": "sha256:1edbe3c339b0ae23574a2749d23d9a3c4f6cdcb9c4eba99ec8b845d880190c1f",
+        "keyframeStartSha256": "sha256:93fe26324d98f3c67d9742d97cafaf891cadd159c14d48ca2a1e5161f0f9b08b",
+        "keyframeEndSha256": "sha256:05f61261bc4eec1118409d2a7eb7450c8a594bdeb81676088e18c852127e5e8b",
+        "casRef": "sha256:98558b2cf8c573254db1d5ccbbcddcc06ede68ba7a7e61b389122920d06dbd51",
+        "manifestSha256": "sha256:46f8320ec41e680d10ddbfb07e6885eca5f9547c58c84d0e26446b2c62626400",
+        "manifestBytes": 3121,
+        "evidenceDirectory": "/home/ctyun/文档/video-master-src/docs/evidence/runtime-asset-separation/m8-closure/films/continuous-story"
+      }
+    ],
+    "filmEvidence": [
+      {
+        "id": "software-promo",
+        "directory": "docs/evidence/runtime-asset-separation/m8-closure/films/software-promo",
+        "files": [
+          "output.mp4",
+          "contact-sheet.png",
+          "keyframe-start.png",
+          "keyframe-end.png",
+          "ffprobe.json",
+          "timeline.json",
+          "manifest.json",
+          "render-log.json"
+        ],
+        "missing": [],
+        "mp4Sha256": "sha256:a1e7e76c5f2220ee308f11f3abb7d1a475172469ee24f048cecc06bdd036bc7f",
+        "mp4Bytes": 28068,
+        "frameCount": 8,
+        "fps": 12,
+        "durationSec": 0.666667,
+        "audioCodec": "aac",
+        "sha256Matches": true,
+        "decodeVerified": true,
+        "ffprobeVerified": true,
+        "ok": true,
+        "notes": []
+      },
+      {
+        "id": "tech-tutorial",
+        "directory": "docs/evidence/runtime-asset-separation/m8-closure/films/tech-tutorial",
+        "files": [
+          "output.mp4",
+          "contact-sheet.png",
+          "keyframe-start.png",
+          "keyframe-end.png",
+          "ffprobe.json",
+          "timeline.json",
+          "manifest.json",
+          "render-log.json"
+        ],
+        "missing": [],
+        "mp4Sha256": "sha256:486b918c4fff15bdd36f2110aeff5d94d4a0e39316b8f5bc0ff0e99772732f90",
+        "mp4Bytes": 32416,
+        "frameCount": 8,
+        "fps": 12,
+        "durationSec": 0.666667,
+        "audioCodec": "aac",
+        "sha256Matches": true,
+        "decodeVerified": true,
+        "ffprobeVerified": true,
+        "ok": true,
+        "notes": []
+      },
+      {
+        "id": "childrens-storybook",
+        "directory": "docs/evidence/runtime-asset-separation/m8-closure/films/childrens-storybook",
+        "files": [
+          "output.mp4",
+          "contact-sheet.png",
+          "keyframe-start.png",
+          "keyframe-end.png",
+          "ffprobe.json",
+          "timeline.json",
+          "manifest.json",
+          "render-log.json"
+        ],
+        "missing": [],
+        "mp4Sha256": "sha256:2a641415e403b688fddf98d578916b8fbc76b8c32993aa2f2b7d33abcdb3f0b8",
+        "mp4Bytes": 25884,
+        "frameCount": 8,
+        "fps": 12,
+        "durationSec": 0.666667,
+        "audioCodec": "aac",
+        "sha256Matches": true,
+        "decodeVerified": true,
+        "ffprobeVerified": true,
+        "ok": true,
+        "notes": []
+      },
+      {
+        "id": "continuous-story",
+        "directory": "docs/evidence/runtime-asset-separation/m8-closure/films/continuous-story",
+        "files": [
+          "output.mp4",
+          "contact-sheet.png",
+          "keyframe-start.png",
+          "keyframe-end.png",
+          "ffprobe.json",
+          "timeline.json",
+          "manifest.json",
+          "render-log.json"
+        ],
+        "missing": [],
+        "mp4Sha256": "sha256:98558b2cf8c573254db1d5ccbbcddcc06ede68ba7a7e61b389122920d06dbd51",
+        "mp4Bytes": 19018,
+        "frameCount": 8,
+        "fps": 12,
+        "durationSec": 0.666667,
+        "audioCodec": "aac",
+        "sha256Matches": true,
+        "decodeVerified": true,
+        "ffprobeVerified": true,
+        "ok": true,
+        "notes": []
+      }
+    ],
+    "crossProjectReuse": {
+      "promotedPin": {
+        "id": "m8-film1-frosted-glass-promo",
+        "version": "1.0.0",
+        "digest": "sha256:235406c2237efbc1c50c1a824650d126d9dd0984ff86bda7524338ba2be970fa"
+      },
+      "confidence": 1,
+      "proofStatus": "verified",
+      "sourceFrameHash": "sha256:394cdaf34802340c655ca078cedc6f1f996743bb1a633b70386e81f154dd05b9",
+      "projectBFrameHash": "sha256:394cdaf34802340c655ca078cedc6f1f996743bb1a633b70386e81f154dd05b9",
+      "byteIdentical": true
+    }
+  },
+  "testRuns": {
+    "fourFilmAcceptance": {
+      "command": "pnpm exec vitest run e2e/m8-four-films/four-films.integration.test.ts",
+      "status": "pass",
+      "passedFiles": 1,
+      "failedFiles": 0,
+      "passedTests": 7,
+      "failedTests": 0,
+      "duration": "64.29s"
+    },
+    "supportingSuites": {
+      "command": "pnpm exec vitest run packages/core/test/s1-descriptors-and-library-v2.test.ts packages/core/test/s2-instance-identity-and-materialize.test.ts packages/core/test/s3-persistent-install-and-proof.test.ts packages/core/test/s4-atomic-apply-and-model-entry.test.ts packages/core/test/s5-production-freeze-and-recovery.test.ts packages/core/test/s6-auto-extraction-and-reuse.test.ts packages/core/test/s7-style-packs-v2-and-offline-restore.test.ts packages/core/test/m2-production-lifecycle.test.ts packages/core/src/asset-compiler/asset-compiler.test.ts packages/core/src/style-algorithms/style-algorithms.test.ts packages/core/src/character/character.test.ts packages/core/src/library/cross-shot-recipe.test.ts packages/core/src/library/library-v2.test.ts packages/core/src/selector/selector.test.ts packages/core/src/shorthand-dsl/shorthand-dsl.test.ts packages/core/src/text-layout/text-layout.test.ts packages/core/src/tts/word-timing.test.ts packages/core/src/director-skills/director-skills.test.ts packages/export-ffmpeg/src/bgm-ducking.test.ts apps/mcp-server/src/gateway/translate/s4-model-library-entry.integration.test.ts apps/mcp-app/src/workbench/asset-library.test.ts apps/mcp-app/src/workbench/workbench.test.ts packages/renderer-native/src/vector-fidelity.integration.test.ts",
+      "ran": true,
+      "status": "pass",
+      "passedFiles": 23,
+      "failedFiles": 0,
+      "passedTests": 221,
+      "failedTests": 0,
+      "duration": "28.06s"
+    },
+    "mergeBlockingGates": [
+      "pnpm run dev:doctor",
+      "pnpm --filter @motion/export-ffmpeg test",
+      "pnpm run format:changed:write",
+      "pnpm run lint",
+      "pnpm run typecheck:all",
+      "pnpm run check:boundaries",
+      "pnpm run mcp:smoke (tools=9)"
+    ]
+  },
+  "raLedger": [
+    {
+      "id": "RA-01",
+      "title": "Boundary & controlled code",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s1-descriptors-and-library-v2.test.ts",
+          "commit": "325cb60",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-02",
+      "title": "Built-in/external same protocol, 16 StylePacks preserved",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s7-style-packs-v2-and-offline-restore.test.ts",
+          "commit": "176e0fe",
+          "executed": true
+        },
+        {
+          "path": "packages/core/src/style-algorithms/style-algorithms.test.ts",
+          "commit": "f3ec007",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-03",
+      "title": "V2 types, fields & compatibility",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s1-descriptors-and-library-v2.test.ts",
+          "commit": "325cb60",
+          "executed": true
+        },
+        {
+          "path": "packages/core/src/library/library-v2.test.ts",
+          "commit": "e3c15ec",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-04",
+      "title": "Multi-instance, namespace & random source",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s2-instance-identity-and-materialize.test.ts",
+          "commit": "4262bd4",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-05",
+      "title": "Full orchestration & time/parameter rules",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s2-instance-identity-and-materialize.test.ts",
+          "commit": "4262bd4",
+          "executed": true
+        },
+        {
+          "path": "packages/core/src/shorthand-dsl/shorthand-dsl.test.ts",
+          "commit": "ceecb12",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-06",
+      "title": "Core atomic apply & replay",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s4-atomic-apply-and-model-entry.test.ts",
+          "commit": "9656dfa",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-07",
+      "title": "Source/lock in revision identity",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s4-atomic-apply-and-model-entry.test.ts",
+          "commit": "9656dfa",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-08",
+      "title": "Normal model tools consume the pin",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s4-atomic-apply-and-model-entry.test.ts",
+          "commit": "9656dfa",
+          "executed": true
+        },
+        {
+          "path": "apps/mcp-server/src/gateway/translate/s4-model-library-entry.integration.test.ts",
+          "commit": "9656dfa",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-09",
+      "title": "Scope, version & restart retrieval",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s3-persistent-install-and-proof.test.ts",
+          "commit": "ae16576",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-10",
+      "title": "Remote index matches packages/dependencies",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s3-persistent-install-and-proof.test.ts",
+          "commit": "ae16576",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-11",
+      "title": "Install atomicity & concurrent recovery",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s3-persistent-install-and-proof.test.ts",
+          "commit": "ae16576",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-12",
+      "title": "Proof comes from real execution",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s3-persistent-install-and-proof.test.ts",
+          "commit": "ae16576",
+          "executed": true
+        },
+        {
+          "path": "e2e/m8-four-films/four-films.integration.test.ts",
+          "commit": "e4ddc19",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-13",
+      "title": "Every formal entry creates a run first",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s5-production-freeze-and-recovery.test.ts",
+          "commit": "e3254e1",
+          "executed": true
+        },
+        {
+          "path": "packages/core/test/m2-production-lifecycle.test.ts",
+          "commit": "fad6726",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-14",
+      "title": "Frozen plan matches actual dependencies",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s5-production-freeze-and-recovery.test.ts",
+          "commit": "e3254e1",
+          "executed": true
+        },
+        {
+          "path": "packages/core/test/m2-production-lifecycle.test.ts",
+          "commit": "fad6726",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-15",
+      "title": "Idempotency, attempt isolation & stale workers",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s5-production-freeze-and-recovery.test.ts",
+          "commit": "e3254e1",
+          "executed": true
+        },
+        {
+          "path": "packages/core/test/m2-production-lifecycle.test.ts",
+          "commit": "fad6726",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-16",
+      "title": "Required objects never skipped, GC preserves archives",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s5-production-freeze-and-recovery.test.ts",
+          "commit": "e3254e1",
+          "executed": true
+        },
+        {
+          "path": "packages/core/test/m2-production-lifecycle.test.ts",
+          "commit": "fad6726",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-17",
+      "title": "Execution/archive separation & recovery",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s5-production-freeze-and-recovery.test.ts",
+          "commit": "e3254e1",
+          "executed": true
+        },
+        {
+          "path": "packages/core/test/m2-production-lifecycle.test.ts",
+          "commit": "fad6726",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-18",
+      "title": "Auto candidates & real Project B reuse",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s6-auto-extraction-and-reuse.test.ts",
+          "commit": "b722f4b",
+          "executed": true
+        },
+        {
+          "path": "e2e/m8-four-films/four-films.integration.test.ts",
+          "commit": "e4ddc19",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-19",
+      "title": "Offline & clean-environment recovery",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s7-style-packs-v2-and-offline-restore.test.ts",
+          "commit": "176e0fe",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-20",
+      "title": "Original animation vs converted real fidelity (P1)",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/renderer-native/src/vector-fidelity.integration.test.ts",
+          "commit": "9777eb5",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-21",
+      "title": "Native art algorithms & two data variants (P2)",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/src/style-algorithms/style-algorithms.test.ts",
+          "commit": "f3ec007",
+          "executed": true
+        },
+        {
+          "path": "e2e/m8-four-films/four-films.integration.test.ts",
+          "commit": "e4ddc19",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-22",
+      "title": "Rig/action decoupling, second family & cross-shot recipe (P2)",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/src/character/character.test.ts",
+          "commit": "77ec536",
+          "executed": true
+        },
+        {
+          "path": "packages/core/src/library/cross-shot-recipe.test.ts",
+          "commit": "77ec536",
+          "executed": true
+        },
+        {
+          "path": "e2e/m8-four-films/four-films.integration.test.ts",
+          "commit": "e4ddc19",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-23",
+      "title": "V1/legacy compatibility & fallback",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s7-style-packs-v2-and-offline-restore.test.ts",
+          "commit": "176e0fe",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-24",
+      "title": "UI state matches real facts",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "apps/mcp-app/src/workbench/asset-library.test.ts",
+          "commit": "176e0fe",
+          "executed": true
+        },
+        {
+          "path": "apps/mcp-app/src/workbench/workbench.test.ts",
+          "commit": "176e0fe",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-25",
+      "title": "Resource limits, performance & real render gate",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s1-descriptors-and-library-v2.test.ts",
+          "commit": "325cb60",
+          "executed": true
+        },
+        {
+          "path": "e2e/m8-four-films/four-films.integration.test.ts",
+          "commit": "e4ddc19",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "RA-26",
+      "title": "No-change, failure samples & gap continuation",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/test/s6-auto-extraction-and-reuse.test.ts",
+          "commit": "b722f4b",
+          "executed": true
+        }
+      ]
+    }
+  ],
+  "cfLedger": [
+    {
+      "id": "CF-01",
+      "title": "viewBox dimensions preserved",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/src/asset-compiler/asset-compiler.test.ts",
+          "commit": "9777eb5",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "CF-02",
+      "title": "CSS custom properties resolved",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/src/asset-compiler/asset-compiler.test.ts",
+          "commit": "9777eb5",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "CF-03",
+      "title": "every authored element compiled",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/src/asset-compiler/asset-compiler.test.ts",
+          "commit": "9777eb5",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "CF-04",
+      "title": "defs (gradients/clipPath/mask/reusable) preserved",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/src/asset-compiler/asset-compiler.test.ts",
+          "commit": "9777eb5",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "CF-05",
+      "title": "static transforms preserved",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/src/asset-compiler/asset-compiler.test.ts",
+          "commit": "9777eb5",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "CF-06",
+      "title": "CSS keyframes compiled to deterministic tracks",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/src/asset-compiler/asset-compiler.test.ts",
+          "commit": "9777eb5",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "CF-07",
+      "title": "timing (delay/direction/loop/easing) encoded",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/src/asset-compiler/asset-compiler.test.ts",
+          "commit": "9777eb5",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "CF-08",
+      "title": "paint & stroke fidelity encoded",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/src/asset-compiler/asset-compiler.test.ts",
+          "commit": "9777eb5",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "CF-09",
+      "title": "unsupported features surfaced (no silent substitution)",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/src/asset-compiler/asset-compiler.test.ts",
+          "commit": "9777eb5",
+          "executed": true
+        }
+      ]
+    },
+    {
+      "id": "CF-10",
+      "title": "compiled scene passes closed-schema validation",
+      "status": "pass",
+      "evidenceSuites": [
+        {
+          "path": "packages/core/src/asset-compiler/asset-compiler.test.ts",
+          "commit": "9777eb5",
+          "executed": true
+        }
+      ]
+    }
+  ],
+  "verdict": {
+    "fourFilmRealRender": "pass",
+    "fourCompleteMp4Films": "pass",
+    "mp4FilmCount": 4,
+    "mp4FilmEvidence": "pass",
+    "crossProjectReuse": "pass",
+    "raStatusCounts": {
+      "pass": 26,
+      "fail": 0,
+      "not-run": 0,
+      "not-applicable": 0
+    },
+    "cfStatusCounts": {
+      "pass": 10,
+      "fail": 0,
+      "not-run": 0,
+      "not-applicable": 0
+    },
+    "notRun": []
+  }
+}

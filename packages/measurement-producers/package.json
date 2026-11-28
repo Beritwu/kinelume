@@ -1,0 +1,27 @@
+{
+  "name": "@motion/measurement-producers",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FP12-measurement-producers: measurement producers that emit typed, evidence-referenced facts from container and frame data (kinocut only), separate from the verifier decision layer (AI-15).",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "@motion/export-ffmpeg": "workspace:*",
+    "@motion/verifier": "workspace:*"
+  },
+  "devDependencies": {
+    "@motion/project-store": "workspace:*",
+    "@motion/renderer-native": "workspace:*",
+    "@types/node": "24.19.1"
+  }
+}

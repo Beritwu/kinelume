@@ -1,0 +1,12 @@
+{
+  "component": "content.code",
+  "params": {
+    "width": 1280,
+    "height": 720,
+    "language": "python",
+    "mode": "typing",
+    "typingRate": 2,
+    "fontSize": 24,
+    "source": "def normalize(values):\n    total = sum(values)\n    return [v / total for v in values]"
+  }
+}

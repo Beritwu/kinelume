@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "nodeId": "CLOSURE-S3",
+  "filmId": "software-promo",
+  "generatedAt": "2026-11-28T16:27:24.199Z",
+  "seed": 8101,
+  "renderConfig": {
+    "fps": 30,
+    "durationInFrames": 8,
+    "width": 160,
+    "height": 90
+  },
+  "encodeFps": 12,
+  "renderers": [
+    "blender-cycles",
+    "native-chrome-cdp"
+  ],
+  "chrome": {
+    "binary": "/usr/bin/google-chrome",
+    "version": "Google Chrome 147.0.7727.116"
+  },
+  "blender": {
+    "binary": "/home/ctyun/.local/bin/blender",
+    "version": "Blender 4.2.9 LTS"
+  },
+  "frames": [
+    {
+      "index": 0,
+      "renderer": "blender-cycles",
+      "sha256": "sha256:0912c72d0e84fa48ad8f4ce11c3aba20530be2ed1b98a6448afb3bbb3ce4b82e",
+      "uniqueColors": 1972,
+      "luminanceSpan": 255
+    },
+    {
+      "index": 1,
+      "renderer": "blender-cycles",
+      "sha256": "sha256:37787531bbbbd238c76e272b1935bf6d777bc0111d0937a9d5687d7daee2d9a7",
+      "uniqueColors": 2004,
+      "luminanceSpan": 255
+    },
+    {
+      "index": 2,
+      "renderer": "blender-cycles",
+      "sha256": "sha256:4a2ca93d3023a9ba89eacf5b360d65300f1ea8c14bd0c65c5efc1907182d3cb0",
+      "uniqueColors": 2083,
+      "luminanceSpan": 255
+    },
+    {
+      "index": 3,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:03074f0bc0a15004173b184fdc4465d938fca12823a82129c318637b8c1f5f76",
+      "uniqueColors": 2842,
+      "luminanceSpan": 183.12
+    },
+    {
+      "index": 4,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:14f333a6fda41d56c75faccdb89daf49c25e066f1a5cadda1d5fdba07107230c",
+      "uniqueColors": 2933,
+      "luminanceSpan": 195.07
+    },
+    {
+      "index": 5,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:e431d87a0ea34d63abe6b23cc3023e13ae026bfaedd3ea939b2de0539ccd0541",
+      "uniqueColors": 2997,
+      "luminanceSpan": 210.86
+    },
+    {
+      "index": 6,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:a203d87693638e8c4a97d30a00e074f1af112961afa01e903d2365e445f1b94e",
+      "uniqueColors": 2974,
+      "luminanceSpan": 218.07
+    },
+    {
+      "index": 7,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:989ecdfe831acffcc7f98b58a8a9ac7143a43e5b6afdf7e13d2ad4dceebe874e",
+      "uniqueColors": 2973,
+      "luminanceSpan": 220.36
+    }
+  ],
+  "encode": {
+    "width": 160,
+    "height": 90,
+    "frameCount": 8,
+    "durationSec": 0.666667,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "mp4Sha256": "sha256:a1e7e76c5f2220ee308f11f3abb7d1a475172469ee24f048cecc06bdd036bc7f",
+    "mp4Bytes": 28068
+  }
+}

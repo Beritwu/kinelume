@@ -1,0 +1,23 @@
+{
+  "manifest_version": "0.3",
+  "name": "kinelume",
+  "display_name": "kinelume · 映律",
+  "version": "1.0.0",
+  "description": "Deterministic programmatic motion graphics, Chrome CDP & Blender 4.2 Cycles studio for AI agents.",
+  "author": {
+    "name": "Beritwu"
+  },
+  "homepage": "https://kinelume.dev",
+  "server": {
+    "type": "binary",
+    "entry_point": "runtime/node.exe",
+    "mcp_config": {
+      "command": "${__dirname}/runtime/node.exe",
+      "args": ["--experimental-transform-types", "${__dirname}/server/launch.cjs"]
+    }
+  },
+  "tools_generated": true,
+  "compatibility": {
+    "platforms": ["win32"]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "@motion/capability-runtime",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:integration": "vitest run test/integration"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./manifest": {
+      "types": "./src/manifest/index.ts",
+      "default": "./src/manifest/index.ts"
+    },
+    "./escape-hatch": {
+      "types": "./src/escape-hatch/index.ts",
+      "default": "./src/escape-hatch/index.ts"
+    },
+    "./primitives": {
+      "types": "./src/primitives/index.ts",
+      "default": "./src/primitives/index.ts"
+    },
+    "./patterns": {
+      "types": "./src/patterns/index.ts",
+      "default": "./src/patterns/index.ts"
+    },
+    "./resolution": {
+      "types": "./src/resolution/index.ts",
+      "default": "./src/resolution/index.ts"
+    },
+    "./recipes": {
+      "types": "./src/recipes/index.ts",
+      "default": "./src/recipes/index.ts"
+    }
+  },
+  "dependencies": {
+    "@motion/project-store": "workspace:*"
+  },
+  "devDependencies": {
+    "@motion/core": "workspace:*",
+    "@motion/test-support": "workspace:*",
+    "@types/node": "24.19.1"
+  }
+}

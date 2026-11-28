@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://motion.local/protocol/schema/escape-hatch.schema.json",
+  "$comment": "B' boundary-contract IR entity 'EscapeHatch'. Fields copied verbatim from docs/research/motion-mcp-arch-review/04-motion-ir-evaluation.md §5. Typed escape hatch only: a renderer id plus an opaque content-addressed document handle. additionalProperties:false here is the single most important constraint: it forbids code/script/inline/eval and any other executable-text field (ARCHITECTURE.md §4; I-9/I-1).",
+  "title": "EscapeHatch",
+  "description": "A bounded, typed escape hatch to a renderer-native document. No inline code, ever; the document is interpreted by the matching adapter.",
+  "type": "object",
+  "required": ["rendererId", "documentRef"],
+  "additionalProperties": false,
+  "properties": {
+    "rendererId": { "type": "string", "minLength": 1 },
+    "documentRef": {
+      "description": "Opaque content-addressed handle to the escape-hatch document.",
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    }
+  }
+}

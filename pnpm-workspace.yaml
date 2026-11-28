@@ -1,0 +1,9 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+onlyBuiltDependencies:
+  - puppeteer
+allowBuilds:
+  esbuild: true
+  puppeteer: true

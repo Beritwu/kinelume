@@ -1,0 +1,11 @@
+kinelume (映律) — Motion, by design.
+Copyright 2026 kinelume Contributors.
+
+This product is licensed under the Apache License, Version 2.0.
+
+External runtime tools invoked as out-of-process CLI boundaries (not statically
+linked into kinelume core):
+  - Google Chrome / Chrome for Testing (Chromium BSD / Google Chrome Terms)
+  - Blender 4.2 LTS (GNU GPL v3 — invoked strictly via headless CLI subprocess)
+  - FFmpeg / FFprobe (LGPL / GPL — invoked strictly via CLI subprocess)
+  - Kinocut (Apache License 2.0)

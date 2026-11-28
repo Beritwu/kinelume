@@ -1,0 +1,643 @@
+{
+  "probe": "vector-waves-field-evaluation",
+  "mainRepository": "Beritwu/Beritwu-video-master-src",
+  "mainCommit": "ca619be40e2d16c34279cdba89ffc844a09c9ea1",
+  "contractBlob": "e36d89a4dd8ee16912a50ce07721173875c1e0e1",
+  "assetRepository": "Beritwu/video-master-assets",
+  "assetCommit": "2c3da8dc86c866a48e8e83eb85f8244f599fe901",
+  "assetBlob": "fc416087be6887cdda22c34fc6906373472e4cea",
+  "nodeVersion": "v24.22.3",
+  "packagePin": {
+    "id": "scene.claude-code-breakdance-windmill",
+    "version": "1.0.0",
+    "digest": "sha256:7bd7a5f6bed5f8d9a978d69434347039188850b97034214bcfd6d8e3c60b1283"
+  },
+  "validation": {
+    "valid": true,
+    "issues": []
+  },
+  "nodeCount": 9,
+  "nodesWithWaves": 4,
+  "nodesWithAnimate": 0,
+  "frames": [
+    0,
+    18,
+    36,
+    72,
+    144
+  ],
+  "allTransformStatesIdentical": true,
+  "states": [
+    {
+      "frame": 0,
+      "transforms": [
+        {
+          "id": "claude-code-breakdance-windmill-mascot",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "ellipse-1",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 0.22,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "path-2",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 0.6,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "circle-3",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-4",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-5",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-6",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-7",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-8",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        }
+      ]
+    },
+    {
+      "frame": 18,
+      "transforms": [
+        {
+          "id": "claude-code-breakdance-windmill-mascot",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "ellipse-1",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 0.22,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "path-2",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 0.6,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "circle-3",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-4",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-5",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-6",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-7",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-8",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        }
+      ]
+    },
+    {
+      "frame": 36,
+      "transforms": [
+        {
+          "id": "claude-code-breakdance-windmill-mascot",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "ellipse-1",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 0.22,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "path-2",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 0.6,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "circle-3",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-4",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-5",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-6",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-7",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-8",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        }
+      ]
+    },
+    {
+      "frame": 72,
+      "transforms": [
+        {
+          "id": "claude-code-breakdance-windmill-mascot",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "ellipse-1",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 0.22,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "path-2",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 0.6,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "circle-3",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-4",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-5",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-6",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-7",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-8",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        }
+      ]
+    },
+    {
+      "frame": 144,
+      "transforms": [
+        {
+          "id": "claude-code-breakdance-windmill-mascot",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "ellipse-1",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 0.22,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "path-2",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 0.6,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "circle-3",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-4",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-5",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-6",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-7",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        },
+        {
+          "id": "g-8",
+          "value": {
+            "tx": 0,
+            "ty": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotateDeg": 0,
+            "opacity": 1,
+            "pivotX": 0,
+            "pivotY": 0
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Exact source evaluator and asset only. No renderer, video export, or visual QA."
+}

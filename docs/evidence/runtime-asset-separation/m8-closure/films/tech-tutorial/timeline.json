@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "filmId": "tech-tutorial",
+  "title": "CJK tech tutorial with narration + auto-ducked BGM",
+  "fps": 12,
+  "frameCount": 8,
+  "durationSec": 0.6666666666666666,
+  "width": 240,
+  "height": 136,
+  "shots": [
+    {
+      "shotId": "shot-1",
+      "description": "art-deco.emerald-metropolis + CJK Kinsoku/auto-fit kinetic copy + narration/BGM auto-ducking",
+      "narration": "这是一次真实渲染验收，确保中文标点不会出现在行首。每一帧都由本地引擎生成，",
+      "wordCount": 34,
+      "cueFrame": 5
+    }
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:6de073738068654cd972a2b5f90d09c4e4910502452bb52ff46feb7c96a35a82"
+    },
+    {
+      "index": 1,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:f9731f8b1b8b153de1ebc1b9da6b6e669dae2a5d87641ce80cb7633bd1b9cab9"
+    },
+    {
+      "index": 2,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:7032cae2bfd0851d59cc97be8dd83eeb57b337e008d98aae50c077e2c051069b"
+    },
+    {
+      "index": 3,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:f050f25cdc1c1e0a7030459fe2203f6aa826d726d0866b6a00df892807256063"
+    },
+    {
+      "index": 4,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:1be6cb4e9569dab9c631b823a82d76855a7d422239ddfd415e5677d4504d2012"
+    },
+    {
+      "index": 5,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:c876730ffb9c200b7222047b8b00ebebba46a62dfa1767da8c0bdfa0ec3384a5"
+    },
+    {
+      "index": 6,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:cefc0a8529a656adaa907aa37c91527768dd27155f25a227a8bdf081568e6d0d"
+    },
+    {
+      "index": 7,
+      "renderer": "native-chrome-cdp",
+      "sha256": "sha256:0c3e67b70c9a27f593e53f9d7cbe418fe18aaf5b335161ffeb2d12e782ae806b"
+    }
+  ]
+}

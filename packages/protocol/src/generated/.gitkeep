@@ -1,0 +1,5 @@
+Build output directory — intentionally empty in N01-04.
+Generated TypeScript types/validators are produced here from ../schema/*.schema.json
+by the build step. Do not hand-write files in this directory.
+The generator (e.g. json-schema-to-typescript, ajv compiler, or other) is selected
+in N02-01, which also decides and records the concrete scripts.build command.

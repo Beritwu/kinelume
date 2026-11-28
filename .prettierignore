@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+out/
+pnpm-lock.yaml
+*.tsbuildinfo
+specs/comms/LEDGER.md
+apps/mcp-app/src/workbench/generated/studio-client-runtime.ts
+# Generated, content-addressed acceptance evidence must keep its exact bytes.
+docs/evidence/

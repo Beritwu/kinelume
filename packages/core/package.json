@@ -1,0 +1,142 @@
+{
+  "name": "@motion/core",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:repair": "vitest run src/repair"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./renderer-adapter": {
+      "types": "./src/renderer-adapter/index.ts",
+      "default": "./src/renderer-adapter/index.ts"
+    },
+    "./renderer-selection": {
+      "types": "./src/renderer-selection/index.ts",
+      "default": "./src/renderer-selection/index.ts"
+    },
+    "./preview-session": {
+      "types": "./src/preview-session/index.ts",
+      "default": "./src/preview-session/index.ts"
+    },
+    "./export-orchestration": {
+      "types": "./src/export-orchestration/index.ts",
+      "default": "./src/export-orchestration/index.ts"
+    },
+    "./derivation": {
+      "types": "./src/derivation/index.ts",
+      "default": "./src/derivation/index.ts"
+    },
+    "./agent-facade": {
+      "types": "./src/agent-facade/index.ts",
+      "default": "./src/agent-facade/index.ts"
+    },
+    "./cost": {
+      "types": "./src/cost/index.ts",
+      "default": "./src/cost/index.ts"
+    },
+    "./gateway": {
+      "types": "./src/gateway/index.ts",
+      "default": "./src/gateway/index.ts"
+    },
+    "./frame-component": {
+      "types": "./src/frame-component/index.ts",
+      "default": "./src/frame-component/index.ts"
+    },
+    "./scene-source": {
+      "types": "./src/scene-source/index.ts",
+      "default": "./src/scene-source/index.ts"
+    },
+    "./capability-effect": {
+      "types": "./src/capability-effect/index.ts",
+      "default": "./src/capability-effect/index.ts"
+    },
+    "./review": {
+      "types": "./src/review/index.ts",
+      "default": "./src/review/index.ts"
+    },
+    "./toolhost": {
+      "types": "./src/toolhost/index.ts",
+      "default": "./src/toolhost/index.ts"
+    },
+    "./pack-manifest": {
+      "types": "./src/pack-manifest/index.ts",
+      "default": "./src/pack-manifest/index.ts"
+    },
+    "./style-pack": {
+      "types": "./src/style-pack/index.ts",
+      "default": "./src/style-pack/index.ts"
+    },
+    "./motion-scene": {
+      "types": "./src/motion-scene/index.ts",
+      "default": "./src/motion-scene/index.ts"
+    },
+    "./scene-studio": {
+      "types": "./src/scene-studio/index.ts",
+      "default": "./src/scene-studio/index.ts"
+    },
+    "./narration-delivery": {
+      "types": "./src/narration-delivery/index.ts",
+      "default": "./src/narration-delivery/index.ts"
+    },
+    "./tts": {
+      "types": "./src/tts/index.ts",
+      "default": "./src/tts/index.ts"
+    },
+    "./character": {
+      "types": "./src/character/index.ts",
+      "default": "./src/character/index.ts"
+    },
+    "./vector-scene": {
+      "types": "./src/vector-scene/index.ts",
+      "default": "./src/vector-scene/index.ts"
+    },
+    "./asset-compiler": {
+      "types": "./src/asset-compiler/index.ts",
+      "default": "./src/asset-compiler/index.ts"
+    },
+    "./motion-compiler": {
+      "types": "./src/motion-compiler/index.ts",
+      "default": "./src/motion-compiler/index.ts"
+    },
+    "./style-algorithms": {
+      "types": "./src/style-algorithms/index.ts",
+      "default": "./src/style-algorithms/index.ts"
+    },
+    "./text-layout": {
+      "types": "./src/text-layout/index.ts",
+      "default": "./src/text-layout/index.ts"
+    },
+    "./shorthand-dsl": {
+      "types": "./src/shorthand-dsl/index.ts",
+      "default": "./src/shorthand-dsl/index.ts"
+    },
+    "./selector": {
+      "types": "./src/selector/index.ts",
+      "default": "./src/selector/index.ts"
+    },
+    "./director-skills": {
+      "types": "./src/director-skills/index.ts",
+      "default": "./src/director-skills/index.ts"
+    }
+  },
+  "dependencies": {
+    "@motion/browser-runtime": "workspace:*",
+    "@motion/capability-runtime": "workspace:*",
+    "@motion/isolation": "workspace:*",
+    "@motion/project-store": "workspace:*",
+    "@motion/protocol": "workspace:*",
+    "@motion/verifier": "workspace:*",
+    "ajv": "8.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.1"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "component": "content.terminal",
+  "params": {
+    "width": 1280,
+    "height": 720,
+    "prompt": "$",
+    "typingRate": 4,
+    "fontSize": 24,
+    "entries": [
+      {
+        "command": "python -m pytest tests/test_normalize.py",
+        "output": "3 passed in 0.42s",
+        "exitCode": 0
+      },
+      {
+        "command": "python -m pytest tests/test_edge_empty.py",
+        "output": "FAILED tests/test_edge_empty.py::test_empty - ZeroDivisionError",
+        "exitCode": 1
+      }
+    ]
+  }
+}

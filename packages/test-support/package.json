@@ -1,0 +1,35 @@
+{
+  "name": "@motion/test-support",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./n05-e2e": {
+      "types": "./src/n05-e2e/index.ts",
+      "default": "./src/n05-e2e/index.ts"
+    }
+  },
+  "dependencies": {
+    "@motion/core": "workspace:*",
+    "@motion/project-store": "workspace:*",
+    "@motion/protocol": "workspace:*"
+  },
+  "devDependencies": {
+    "@motion/browser-runtime": "workspace:*",
+    "@motion/capability-runtime": "workspace:*",
+    "@motion/export-ffmpeg": "workspace:*",
+    "@motion/renderer-canvas": "workspace:*",
+    "@motion/renderer-native": "workspace:*",
+    "@types/node": "24.19.1",
+    "ajv": "8.20.0"
+  }
+}

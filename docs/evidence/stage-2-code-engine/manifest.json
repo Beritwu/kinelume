@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-11-27T08:08:25.413Z",
+  "config": {
+    "fps": 30,
+    "width": 1280,
+    "height": 720,
+    "durationInFrames": 180
+  },
+  "seed": 42,
+  "shots": [
+    {
+      "id": "01-code-typing",
+      "frame": 110,
+      "file": "01-code-typing.png",
+      "sha256": "sha256:a5a3a4855843b8f25533f9d4af3a9c7b218032b5479e4fc21b729359b36c6fe8"
+    },
+    {
+      "id": "02-code-highlight-wipe",
+      "frame": 165,
+      "file": "02-code-highlight-wipe.png",
+      "sha256": "sha256:dbd327dc7eab1f4c8b3e65861cb55b54bb7f743280a5836bdf72d8720928d651"
+    },
+    {
+      "id": "03-code-diff-slide",
+      "frame": 90,
+      "file": "03-code-diff-slide.png",
+      "sha256": "sha256:acb0d6bc2c6f17ec38f47c39b16354e230f828c7fd96aa6febabbccbc2f94d7b"
+    },
+    {
+      "id": "04-terminal-replay",
+      "frame": 120,
+      "file": "04-terminal-replay.png",
+      "sha256": "sha256:3bab06b8dadfa6cedd8db72760b44c86f1f48d404b2cf02e68c584bb9a7bf200"
+    }
+  ]
+}

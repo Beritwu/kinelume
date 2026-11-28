@@ -1,0 +1,35 @@
+{
+  "test": "apps/mcp-server/test/integration/reference-recreate.real.test.ts",
+  "kinocutVersion": "1.16.1",
+  "encodingOperation": "image-sequence",
+  "source": "sha256:b55f0fb3cca3425e7fd395b15c0d67ce05b2352736efa21db3c5775f70626770",
+  "reconstructed": "sha256:39cc7a3e20e10eb324dc388108e11c32fc7aa93b46e022449f509f75346d2ec5",
+  "composition": {
+    "width": 48,
+    "height": 32,
+    "fps": 24,
+    "durationInFrames": 16
+  },
+  "decodedFrames": 16,
+  "intervals": "[start, end)",
+  "shots": [
+    {
+      "shot": "mcp-workspace:shot-1",
+      "sourceRange": [0, 8],
+      "sourceFrame": 3,
+      "renderedFrame": 3,
+      "reference": "reference-frame-3.png",
+      "reconstruction": "reconstructed-frame-3.png",
+      "normalizedRgbMeanAbsoluteError": 0.0032764842047930285
+    },
+    {
+      "shot": "mcp-workspace:shot-2",
+      "sourceRange": [8, 16],
+      "sourceFrame": 11,
+      "renderedFrame": 11,
+      "reference": "reference-frame-11.png",
+      "reconstruction": "reconstructed-frame-11.png",
+      "normalizedRgbMeanAbsoluteError": 0.00026892701525054466
+    }
+  ]
+}

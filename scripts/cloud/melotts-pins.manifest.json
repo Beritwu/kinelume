@@ -1,0 +1,226 @@
+{
+  "schema": "svgvideo.melotts-pins.v1",
+  "note": "Authoritative SHA-256 pins for ACR-FACTORY-FP34-002 offline MeloTTS provisioning on Cloud Linux / Colab / Windows hosts",
+  "melotts_source_repo": "myshell-ai/MeloTTS",
+  "melotts_source_commit": "209145371cff8fc3bd60d7be902ea69cbdb7965a",
+  "melotts_source_zip_bytes": 5905962,
+  "melotts_source_zip_sha256": "3edf1b2ab60e777691ab2ec5fba837e278f60761c296bc5d753da5ab8ab5754e",
+  "melo_chinese_repo": "myshell-ai/MeloTTS-Chinese",
+  "melo_chinese_repo_commit": "af5d207a364ea4208c6f589c89f57f88414bdd16",
+  "bert_repo": "google-bert/bert-base-multilingual-uncased",
+  "bert_hf_cache_dir_id": "models--bert-base-multilingual-uncased",
+  "bert_repo_commit": "7cbf9a625e29989f6b9c6c2fa68234c304f7e38f",
+  "files": {
+    "melo/checkpoint.pth": {
+      "repo": "myshell-ai/MeloTTS-Chinese",
+      "commit": "af5d207a364ea4208c6f589c89f57f88414bdd16",
+      "remote_path": "checkpoint.pth",
+      "bytes": 207770124,
+      "sha256": "a74e9eadffff065c75eb6dfa040efa72cad23e72cfea70d39190bc174fb97093",
+      "official_lfs_sha256": "a74e9eadffff065c75eb6dfa040efa72cad23e72cfea70d39190bc174fb97093",
+      "size_matches_official": true,
+      "hash_matches_official": true
+    },
+    "melo/config.json": {
+      "repo": "myshell-ai/MeloTTS-Chinese",
+      "commit": "af5d207a364ea4208c6f589c89f57f88414bdd16",
+      "remote_path": "config.json",
+      "bytes": 2296,
+      "sha256": "d58b5acdab89ad2bbd65325affab309ae3cb964834b02f9a60587474e81c8bb9",
+      "official_lfs_sha256": null,
+      "size_matches_official": true,
+      "hash_matches_official": null
+    },
+    "bert/config.json": {
+      "repo": "google-bert/bert-base-multilingual-uncased",
+      "commit": "7cbf9a625e29989f6b9c6c2fa68234c304f7e38f",
+      "remote_path": "config.json",
+      "bytes": 625,
+      "sha256": "fba5d4b0a351a43f6ccb7a6587301fd9f6876ca36aae62af762af67c8f18db1c",
+      "official_lfs_sha256": null,
+      "size_matches_official": true,
+      "hash_matches_official": null
+    },
+    "bert/model.safetensors": {
+      "repo": "google-bert/bert-base-multilingual-uncased",
+      "commit": "7cbf9a625e29989f6b9c6c2fa68234c304f7e38f",
+      "remote_path": "model.safetensors",
+      "bytes": 672247920,
+      "sha256": "b33adb2b700b7029a64a4a14ddec6bda8555d2ca879e80a75789fd9542a6290e",
+      "official_lfs_sha256": "b33adb2b700b7029a64a4a14ddec6bda8555d2ca879e80a75789fd9542a6290e",
+      "size_matches_official": true,
+      "hash_matches_official": true
+    },
+    "bert/tokenizer.json": {
+      "repo": "google-bert/bert-base-multilingual-uncased",
+      "commit": "7cbf9a625e29989f6b9c6c2fa68234c304f7e38f",
+      "remote_path": "tokenizer.json",
+      "bytes": 1715180,
+      "sha256": "41a9e8ccfd02a7bf5bb8426ed22eec3a5bd81d85d7c10ef4a5cbdbfa21faa21b",
+      "official_lfs_sha256": null,
+      "size_matches_official": true,
+      "hash_matches_official": null
+    },
+    "bert/tokenizer_config.json": {
+      "repo": "google-bert/bert-base-multilingual-uncased",
+      "commit": "7cbf9a625e29989f6b9c6c2fa68234c304f7e38f",
+      "remote_path": "tokenizer_config.json",
+      "bytes": 48,
+      "sha256": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+      "official_lfs_sha256": null,
+      "size_matches_official": true,
+      "hash_matches_official": null
+    },
+    "bert/vocab.txt": {
+      "repo": "google-bert/bert-base-multilingual-uncased",
+      "commit": "7cbf9a625e29989f6b9c6c2fa68234c304f7e38f",
+      "remote_path": "vocab.txt",
+      "bytes": 871891,
+      "sha256": "87b44292b452f6c05afa49b2e488e7eedf79ea4f4c39db6f2f4b37764228ef3f",
+      "official_lfs_sha256": null,
+      "size_matches_official": true,
+      "hash_matches_official": null
+    }
+  },
+  "tokenizer_only_repos": {
+    "bert-base-uncased": {
+      "hf_repo": "google-bert/bert-base-uncased",
+      "hf_cache_dir_id": "models--bert-base-uncased",
+      "snapshot_commit": "86b5e0934494bd15c9632b12f734a8a67f723594",
+      "files": {
+        "config.json": {
+          "bytes": 570,
+          "sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20"
+        },
+        "LICENSE": {
+          "bytes": 11356,
+          "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+        },
+        "tokenizer.json": {
+          "bytes": 466062,
+          "sha256": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98"
+        },
+        "tokenizer_config.json": {
+          "bytes": 48,
+          "sha256": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10"
+        },
+        "vocab.txt": {
+          "bytes": 231508,
+          "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+        },
+        "coreml/fill-mask/float32_model.mlpackage/Manifest.json": {
+          "bytes": 617,
+          "sha256": "4e9566ed44c3c401dada9ff243e0efbd570f9bc4e55dd7fdfb937cb23993c94c"
+        },
+        "coreml/fill-mask/float32_model.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+          "bytes": 164911,
+          "sha256": "59ebda1b73ce46947d8e6be8b39f018aae7d6c4d5809537225fdaaadd940e993"
+        }
+      }
+    },
+    "dbmdz/bert-base-french-europeana-cased": {
+      "hf_repo": "dbmdz/bert-base-french-europeana-cased",
+      "hf_cache_dir_id": "models--dbmdz--bert-base-french-europeana-cased",
+      "snapshot_commit": "b895c3cf291f7bf4c15639078a6bee0b3e272c5b",
+      "files": {
+        "config.json": {
+          "bytes": 420,
+          "sha256": "0da603d6d30507b56d7ff92010bf68b95b9c6330be707c578c18bffc9baaced0"
+        },
+        "tokenizer_config.json": {
+          "bytes": 83,
+          "sha256": "25f2b98fcd4c39add7f30fa8e129c9d7d1fc2d27a37d615ae6452a47dca10378"
+        },
+        "vocab.txt": {
+          "bytes": 227141,
+          "sha256": "2012518b30b8c3534aaa98b1c39f988158b925633b0039d7f273ca96017b77ad"
+        }
+      }
+    },
+    "tohoku-nlp/bert-base-japanese-v3": {
+      "hf_repo": "tohoku-nlp/bert-base-japanese-v3",
+      "hf_cache_dir_id": "models--tohoku-nlp--bert-base-japanese-v3",
+      "snapshot_commit": "65243d6e5629b969c77309f217bd7b1a79d43c7e",
+      "files": {
+        "config.json": {
+          "bytes": 472,
+          "sha256": "2a86800f7f45c980d14cbb0f22a71e4f42642fad8c4b2b658fb98b65dfa9e527"
+        },
+        "tokenizer_config.json": {
+          "bytes": 251,
+          "sha256": "d40f1e84b9a179a96b5e143ac54151158bb8c703b5134da4ea98a3faf4643ce8"
+        },
+        "vocab.txt": {
+          "bytes": 231026,
+          "sha256": "5e9a696b0191b833cfdf8eefada01f41f23ccbd7e7746946864260b1cdd0a784"
+        }
+      }
+    },
+    "kykim/bert-kor-base": {
+      "hf_repo": "kykim/bert-kor-base",
+      "hf_cache_dir_id": "models--kykim--bert-kor-base",
+      "snapshot_commit": "1779cc0982ada0216dd6de0dd4e86fb78201926d",
+      "files": {
+        "config.json": {
+          "bytes": 725,
+          "sha256": "c37ae92c39e3600e7c9645148e406286d44c9863cb8a237196ac6ad35bc47749"
+        },
+        "tokenizer_config.json": {
+          "bytes": 80,
+          "sha256": "cac5808f517ce8a9706e7e18f29a45bc819a316c4f3222294a2a7db49490cf1b"
+        },
+        "vocab.txt": {
+          "bytes": 344259,
+          "sha256": "25a329a892130c73f7dffd6aafa0382d713f93633ef320e49ea54a449096a089"
+        }
+      }
+    },
+    "dccuchile/bert-base-spanish-wwm-uncased": {
+      "hf_repo": "dccuchile/bert-base-spanish-wwm-uncased",
+      "hf_cache_dir_id": "models--dccuchile--bert-base-spanish-wwm-uncased",
+      "snapshot_commit": "d1c9c4565c9d6731e57ed7f027b802697bad861e",
+      "files": {
+        "config.json": {
+          "bytes": 650,
+          "sha256": "ee7d29a157d70dd6736e8dfadff7e32544566c701e95565a8849c1e65218e86f"
+        },
+        "special_tokens_map.json": {
+          "bytes": 134,
+          "sha256": "bd6ed009009f8264d0ef87d5b50798cb57c5219a0bbb7c8973372855241aa05f"
+        },
+        "tokenizer.json": {
+          "bytes": 486125,
+          "sha256": "ff36242d47f9721d0279969b0337693ffa891ee264bc1fc67af70caee9a1f619"
+        },
+        "tokenizer_config.json": {
+          "bytes": 310,
+          "sha256": "bb31376a755297ba6ac0d2a802d89e9aa92bf4fa2c41dfe745244e643d62d84a"
+        },
+        "vocab.txt": {
+          "bytes": 247723,
+          "sha256": "a7e3f713aafb7d9dbd789a0f0bc30a457e622d963294e40b391b4d83ca4508b5"
+        }
+      }
+    }
+  },
+  "nltk_data_zips": {
+    "cmudict": {
+      "extract_subdir": "corpora",
+      "bytes": 896069,
+      "sha256": "d07cca47fd72ad32ea9d8ad1219f85301eeaf4568f8b6b73747506a71fb5afd6",
+      "source": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/cmudict.zip"
+    },
+    "averaged_perceptron_tagger": {
+      "extract_subdir": "taggers",
+      "bytes": 2526731,
+      "sha256": "e1f13cf2532daadfd6f3bc481a49859f0b8ea6432ccdcd83e6a49a5f19008de9",
+      "source": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/taggers/averaged_perceptron_tagger.zip"
+    },
+    "averaged_perceptron_tagger_eng": {
+      "extract_subdir": "taggers",
+      "bytes": 1539115,
+      "sha256": "6025f530624335c67d6547d44757b357b4e79bae030a0383e9887a92c1718f0b",
+      "source": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/taggers/averaged_perceptron_tagger_eng.zip"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "component": "content.chart",
+  "params": {
+    "width": 1280,
+    "height": 720,
+    "chartType": "bar",
+    "series": [
+      { "name": "Baseline", "values": [120, 95, 140] },
+      { "name": "Optimised", "values": [70, 60, 85] }
+    ],
+    "axis": { "xLabel": "Workload", "yLabel": "Latency ms", "min": 0, "max": 200 }
+  }
+}

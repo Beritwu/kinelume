@@ -1,0 +1,95 @@
+{
+  "generatedAt": "2026-11-27T11:41:30.712Z",
+  "projectId": "e2e-20s-code-film",
+  "film": {
+    "mp4Path": "docs/evidence/e2e-20s-code-film/code-walkthrough-20s.mp4",
+    "sizeBytes": 230410,
+    "contentHash": "sha256:f35c0d1f155b523de2939f298484e8a8f68299595abf031e9f9c3ce14cc53392",
+    "fps": 30,
+    "totalFrames": 600,
+    "expectedDurationSeconds": 20,
+    "shotCount": 4,
+    "probedByKinocut": {
+      "audioTrackCount": 1,
+      "durationSeconds": 20,
+      "videoDurationSeconds": 20,
+      "audioDurationSeconds": 20,
+      "loudnessLufs": -24.26,
+      "truePeakDbtp": -9.82,
+      "maxPeakLevelDb": -24.5,
+      "silenceRanges": [
+        {
+          "startSeconds": 0.4,
+          "endSeconds": 4.8
+        },
+        {
+          "startSeconds": 5.6,
+          "endSeconds": 10.4
+        },
+        {
+          "startSeconds": 10.81,
+          "endSeconds": 15.61
+        },
+        {
+          "startSeconds": 16.81,
+          "endSeconds": 18.01
+        },
+        {
+          "startSeconds": 18.81,
+          "endSeconds": 20
+        }
+      ],
+      "executable": "/home/ctyun/.cache/svgvideo-toolchain/kinocut-vm-exact-5fd7ce5/bin/kino",
+      "kinocutVersion": "1.16.1"
+    },
+    "audio": {
+      "audioDocumentRef": "sha256:be72752ed9e5f3d21b216a6351b94c5e439eea3034bd5df46f8ce13255472988",
+      "audioInputs": [
+        {
+          "casRef": "sha256:01a2f28d8347c603cb19ba8ff39d5fab13377d21ebf3b9fa56e42aa4deae76c1",
+          "startSeconds": 0,
+          "gain": 0.8,
+          "fadeInSeconds": null,
+          "fadeOutSeconds": null
+        }
+      ],
+      "muxSettings": {
+        "keepSourceAudio": false,
+        "audioBitrate": null,
+        "trackCount": 1
+      },
+      "outputAudioTrackCount": 1,
+      "kinocutVersion": "1.16.1"
+    },
+    "productionRunId": "run_80baaf98d2df4b70",
+    "runExecutionStatus": "succeeded",
+    "runArchiveStatus": "durable",
+    "runReuseStatus": "published",
+    "hasDurableReceipt": true
+  },
+  "singleShotProof": {
+    "shotId": "e2e-20s-code-film:shot-2",
+    "productionRunId": "run_34d09d632b3346e9",
+    "audioTrackCount": 1,
+    "validateVerdict": "pass",
+    "visualQaChecks": [
+      {
+        "id": "visual-qa.dead-motion-span",
+        "layer-tag": "perceptual",
+        "measurement": "program",
+        "gate": "advisory",
+        "confidence": "clean",
+        "evidence-ref": {
+          "casRef": "sha256:f632c427498e50578a3dc6a37b873b8afd7477e6592f8e9b80dffdb971afa69d",
+          "note": "[WARNING] Motionless stretch of 5.067s (frames 12..164). [frames 12..164] | Repair: Tighten shot durationFrames, add a subtle camera push / ambient motion, or trigger the next reveal beat earlier."
+        }
+      }
+    ]
+  },
+  "assetLibraryProof": {
+    "initialFindRecipeMatches": 1,
+    "workbenchListCount": 2,
+    "promotedPin": "e2e.code-walkthrough-hero@1.0.0@sha256:6d01b35a16086bbc89ef1f2c85aefad6bd0b8101294d9b11f0083653717ae855",
+    "findRecipeAfterPromoteMatches": 1
+  }
+}

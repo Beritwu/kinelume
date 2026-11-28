@@ -1,0 +1,53 @@
+{
+  "name": "kinelume",
+  "version": "1.0.0",
+  "private": true,
+  "description": "kinelume (映律) — Deterministic programmatic motion graphics, Chrome CDP & Blender 4.2 Cycles studio for AI agents.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0 <25.0.0"
+  },
+  "packageManager": "pnpm@11.5.3",
+  "scripts": {
+    "typecheck": "pnpm -r exec tsc --noEmit",
+    "typecheck:all": "pnpm -r --no-bail exec tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --check .",
+    "format:write": "prettier --write .",
+    "format:changed": "node scripts/check-format-changed.mjs",
+    "format:changed:write": "node scripts/check-format-changed.mjs --write",
+    "test": "vitest run",
+    "test:e2e:happy": "node --test e2e/happy-path/happy-path.e2e.test.mjs",
+    "test:e2e:repair": "node --experimental-transform-types --import ./e2e/repair-path/register-ts-loader.mjs --test e2e/repair-path/run.ts",
+    "test:e2e:security": "node e2e/security-regression/run.mjs",
+    "test:n04": "pnpm --filter @motion/browser-runtime --filter @motion/renderer-canvas test",
+    "check:boundaries": "node .dependency-cruiser.cjs",
+    "generate:media": "node --experimental-transform-types --import ./e2e/repair-path/register-ts-loader.mjs apps/mcp-server/src/generation/cli.ts",
+    "mcp:start": "node --experimental-transform-types --import ./e2e/repair-path/register-ts-loader.mjs apps/mcp-server/src/main.ts",
+    "mcp:smoke": "node scripts/dev-mcp-smoke.mjs",
+    "ci:verify": "bash scripts/ci/verify-workspace.sh",
+    "render-api:start": "node --experimental-transform-types --import ./e2e/repair-path/register-ts-loader.mjs apps/render-api/src/main.ts",
+    "reference:recreate": "node --experimental-transform-types --import ./e2e/repair-path/register-ts-loader.mjs apps/mcp-server/src/skills/reference-cli.ts",
+    "dev:doctor": "node scripts/dev-doctor.mjs",
+    "workflow:state": "node scripts/commander/probe-state.mjs",
+    "workflow:lint": "python3 -B scripts/commander.py lint",
+    "workflow:test": "python3 -B -m unittest scripts.test_dispatch_subagent scripts.test_run_quiet scripts.test_commander && node --test scripts/commander/telemetry.test.mjs",
+    "verify": "pnpm run lint && pnpm run typecheck && pnpm run test && pnpm run check:boundaries"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "dependency-cruiser": "18.5.0",
+    "eslint": "9.39.4",
+    "eslint-config-prettier": "10.1.8",
+    "prettier": "3.9.9",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.70.0",
+    "vitest": "5.0.3"
+  },
+  "homepage": "https://kinelume.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Beritwu/kinelume.git"
+  }
+}

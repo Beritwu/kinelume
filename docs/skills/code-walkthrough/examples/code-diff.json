@@ -1,0 +1,18 @@
+{
+  "component": "content.code",
+  "params": {
+    "width": 1280,
+    "height": 720,
+    "language": "python",
+    "mode": "diff",
+    "fontSize": 24,
+    "source": "def normalize(values):\n    guard = max(total, 1e-9)\n    return [v / guard for v in values]",
+    "highlight": [{ "startLine": 2, "endLine": 2 }],
+    "diff": [
+      { "kind": "context", "text": "def normalize(values):" },
+      { "kind": "remove", "text": "    return [v / total for v in values]" },
+      { "kind": "add", "text": "    guard = max(total, 1e-9)" },
+      { "kind": "add", "text": "    return [v / guard for v in values]" }
+    ]
+  }
+}

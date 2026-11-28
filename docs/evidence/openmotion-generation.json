@@ -1,0 +1,32 @@
+{
+  "verification": "Local fal queue transport fixture; real Video Master CLI, SQLite, FP31 budget/approval, FP47 receipt and CAS media admission. No live fal requests or charges.",
+  "node": "v24.22.1",
+  "results": [
+    {
+      "model": "fal-ai/flux/schnell",
+      "kind": "image",
+      "state": "succeeded",
+      "queuePostCount": 1,
+      "contentType": "image/png",
+      "bytes": 74,
+      "contentRef": "sha256:d28c139bba718d60154960eaca75535a5cc5b59fe2153e998a29251e8e5f4667",
+      "provenanceRef": "sha256:8fe3db09c4d64dbaae0faee32e9a1581558a596710aa3adbdf9150a82b388d98",
+      "receiptStatus": "SUCCEEDED",
+      "receiptRef": "sha256:3bbcf234ad81fb282ed587c934d07e93ac55816e6a5e999b51839fbad068c5ae",
+      "fp31LedgerEntryId": "ledger_34e361f6-6b7b-4e88-b6e2-8b5020db670c"
+    },
+    {
+      "model": "fal-ai/ltx-2.3/text-to-video",
+      "kind": "video",
+      "state": "succeeded",
+      "queuePostCount": 1,
+      "contentType": "video/mp4",
+      "bytes": 1535,
+      "contentRef": "sha256:c6228d718043baf7b350e8744e3dfa1779f18f4c217217dc5b138a2eee4fe33b",
+      "provenanceRef": "sha256:223fb163551469d72655ab560f6ac734df32ca77860b22b70cdf84420497816c",
+      "receiptStatus": "SUCCEEDED",
+      "receiptRef": "sha256:6190f969d81b0490a3b03e732e3f58ccd20dc168f2c3e8652e909ed49648ccf6",
+      "fp31LedgerEntryId": "ledger_238abc5d-254a-464a-a636-db8afc0a1dfe"
+    }
+  ]
+}

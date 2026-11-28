@@ -1,0 +1,18 @@
+{
+  "width": 240,
+  "height": 136,
+  "frameCount": 8,
+  "durationSec": 0.666667,
+  "videoCodec": "h264",
+  "audioCodec": "aac",
+  "hasAudio": true,
+  "expected": {
+    "width": 240,
+    "height": 136,
+    "frameCount": 8,
+    "fps": 12,
+    "durationSec": 0.6666666666666666
+  },
+  "decodeVerified": true,
+  "command": "ffmpeg -v error -xerror -i output.mp4 -f null -"
+}
