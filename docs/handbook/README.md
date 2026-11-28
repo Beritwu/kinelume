@@ -1,19 +1,16 @@
-# Master Handbook — entry page
+# Kinelume MCP handbook
 
-> **Progressive disclosure.** This page is the entry: read it first. Each tool,
-> the workflow, the content components, the error table and the "does not exist"
-> list load on demand. This is the **FINAL** handbook (FP39, node document
-> `docs/construction/VM-FACTORY-001/FP39-master-handbook.md`). Every section
-> describes behaviour that exists in the repository; there are no PENDING
-> markers.
+Start with [installation and client setup](../getting-started.md). This handbook
+describes the MCP tools, editing workflow, scene documents, and error reference.
+Open the individual tool page when you need its parameters or examples.
 
-## 1. What the factory is
+## 1. How Kinelume connects to your client
 
-The factory is an empty, general video-production pipeline driven by a weak
-model through a **frozen, typed tool surface**. The model fills typed parameters;
-it never writes code, paths or shell. One browser composition host (Remotion)
-renders; kinocut is the sole FFmpeg call point; project state lives in one
-Project truth (Project Store + Revision + CAS + provenance).
+Kinelume provides a video-production pipeline through a **typed MCP tool surface**.
+The AI client supplies structured parameters for shots, timing, and edits.
+The native renderer uses Chrome / Chromium for browser graphics; the Blender
+integration handles 3D scenes. Kinocut provides the media export boundary.
+Project Store keeps project state, revisions, and content-addressed assets.
 
 The model sees exactly **9 tools**. Everything else — renderer choice, id
 minting, document admission, export, probing, inspection-evidence generation and
@@ -39,9 +36,8 @@ is in [workflow.md](./workflow.md).
 
 ## 3. The nine frozen tools
 
-The surface is frozen at 9 family-level, renderer-neutral tools (S1/S2 of
-`docs/construction/ARCHITECTURE.md` §6, narrowed by ACR-002 / N08-01-FIX-01).
-Load the page for the tool you need.
+The MCP surface consists of nine renderer-neutral tools. Load the page for the
+tool you need.
 
 | Group             | Tool          | Page                                           |
 | ----------------- | ------------- | ---------------------------------------------- |
@@ -131,7 +127,7 @@ the message.
 
 ## 7. Review images
 
-A weak model self-checks by looking at **bounded, DERIVED** review images
+The AI client reviews its work using **bounded, DERIVED** review images
 (contact sheet / strip / crop) on the result path. The caps, the MIME allowlist,
 the identity binding and the text-only degradation path are in
 [review-images.md](./review-images.md). Raw and hot frames never cross the

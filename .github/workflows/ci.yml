@@ -17,13 +17,13 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Checkout companion V2 asset catalog (kinelume-assets)
         run: |
           git clone --depth 1 https://github.com/Beritwu/kinelume-assets.git "$RUNNER_TEMP/kinelume-assets"
           echo "KINELUME_ASSETS_ROOT=$RUNNER_TEMP/kinelume-assets" >> "$GITHUB_ENV"
-        with:
-          fetch-depth: 0
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v4

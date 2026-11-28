@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="kinelume 映律 — Motion, by design.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="banner-title banner-description">
+  <title id="banner-title">kinelume · 映律 — Make a video. Keep it editable.</title>
+  <desc id="banner-description">Open-source video creation with AI, editable projects, local rendering, and reusable assets. The graphic on the right is a workbench illustration.</desc>
   <defs>
     <pattern id="kl-grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E5E7EB" stroke-width="1" />
@@ -17,9 +19,9 @@
   <!-- Left Column: Official kinelume Brand Mark & Positioning -->
   <g transform="translate(64, 56)">
     <!-- Domain & License Pill -->
-    <rect x="0" y="0" width="328" height="28" rx="14" fill="#FFFFFF" stroke="#D4D4D8" />
+    <rect x="0" y="0" width="268" height="28" rx="14" fill="#FFFFFF" stroke="#D4D4D8" />
     <circle cx="16" cy="14" r="4" fill="#18181B" />
-    <text x="28" y="18" fill="#3F3F46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.4">kinelume.dev · APACHE-2.0 OPEN CORE</text>
+    <text x="28" y="18" fill="#3F3F46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.4">kinelume.dev · Apache 2.0</text>
 
     <!-- Official /// kinelume Lockup -->
     <g transform="translate(0, 52)">
@@ -38,32 +40,23 @@
     </g>
 
     <!-- Positioning Copy -->
-    <text x="2" y="196" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'PingFang SC', sans-serif" font-size="15" font-weight="500">The Deterministic Agentic Video Engine &amp; Modular V2 Visual Package Ecosystem</text>
-    <text x="2" y="220" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13.5">光影有律，帧纯如一 · 前沿模型离线沉淀 V2 积木 · 高性价比模型在线确定性编导</text>
+    <text x="2" y="200" fill="#27272A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="-0.5">Make a video. Keep it editable.</text>
+    <text x="2" y="230" fill="#71717A" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="16">AI 协作创作 · 本地渲染 · 视觉资产复用</text>
 
-    <!-- Architectural Feature Tags -->
-    <g transform="translate(0, 246)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#27272A">
-      <rect x="0" y="0" width="150" height="30" rx="7" fill="#FFFFFF" stroke="#D4D4D8" />
-      <text x="14" y="19">9 Frozen MCP Tools</text>
+    <!-- Product Capabilities -->
+    <g transform="translate(0, 266)" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#27272A">
+      <rect x="0" y="0" width="148" height="32" rx="7" fill="#FFFFFF" stroke="#D4D4D8" />
+      <text x="17" y="21">Editable projects</text>
 
-      <rect x="160" y="0" width="182" height="30" rx="7" fill="#FFFFFF" stroke="#D4D4D8" />
-      <text x="174" y="19">Chrome CDP + Blender 4.2</text>
+      <rect x="158" y="0" width="148" height="32" rx="7" fill="#FFFFFF" stroke="#D4D4D8" />
+      <text x="179" y="21">Reusable assets</text>
 
-      <rect x="352" y="0" width="152" height="30" rx="7" fill="#FFFFFF" stroke="#D4D4D8" />
-      <text x="366" y="19">3-Way Studio Merge</text>
-
-      <rect x="0" y="38" width="166" height="30" rx="7" fill="#FFFFFF" stroke="#D4D4D8" />
-      <text x="14" y="57">Library V2 + Jev Router</text>
-
-      <rect x="176" y="38" width="162" height="30" rx="7" fill="#FFFFFF" stroke="#D4D4D8" />
-      <text x="190" y="57">Shorthand Macro DSL</text>
-
-      <rect x="348" y="38" width="156" height="30" rx="7" fill="#18181B" />
-      <text x="363" y="57" fill="#FAFAFA">Zero Remotion Deps</text>
+      <rect x="316" y="0" width="148" height="32" rx="7" fill="#18181B" />
+      <text x="341" y="21" fill="#FAFAFA">Local rendering</text>
     </g>
   </g>
 
-  <!-- Right Column: Studio Dark Precision Frame -->
+  <!-- Right Column: Workbench Illustration, Not a Product Screenshot -->
   <g transform="translate(652, 46)">
     <rect x="0" y="0" width="488" height="328" rx="16" fill="url(#kl-stage)" stroke="#27272A" stroke-width="1.5" />
     <!-- Top Bar -->
@@ -71,18 +64,18 @@
       <polygon points="8,2 13,2 5,18 0,18" fill="#71717A" />
       <polygon points="16,2 21,2 13,18 8,18" fill="#A1A1AA" />
       <polygon points="24,2 29,2 21,18 16,18" fill="#FAFAFA" />
-      <text x="40" y="14" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="11">kinelume://workbench · F 048/120 · sha256:verified</text>
+      <text x="40" y="14" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="11">WORKBENCH · ILLUSTRATION</text>
     </g>
     <line x1="0" y1="40" x2="488" y2="40" stroke="#27272A" />
 
     <!-- Stage Viewport -->
     <rect x="18" y="54" width="306" height="174" rx="10" fill="#090A0D" stroke="#27272A" />
     <rect x="34" y="70" width="142" height="142" rx="9" fill="#14161C" stroke="#52525B" />
-    <text x="48" y="94" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6">KINE · LUME STAGE</text>
-    <text x="48" y="120" fill="#FAFAFA" font-family="-apple-system, Inter, sans-serif" font-size="17" font-weight="700">270× Faster</text>
-    <text x="48" y="140" fill="#71717A" font-family="ui-monospace, monospace" font-size="10">Pure f(scene, t, seed)</text>
+    <text x="48" y="94" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6">YOUR NEXT VIDEO</text>
+    <text x="48" y="120" fill="#FAFAFA" font-family="-apple-system, Inter, sans-serif" font-size="17" font-weight="700">Tell your story.</text>
+    <text x="48" y="140" fill="#71717A" font-family="ui-monospace, monospace" font-size="10">Keep creating.</text>
     <rect x="48" y="160" width="108" height="22" rx="5" fill="#27272A" />
-    <text x="58" y="175" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="9.5">@word:缩短 -2f</text>
+    <text x="58" y="175" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="9.5">TITLE LAYER</text>
 
     <!-- Monochrome Precision Bars with Selection Frame -->
     <g transform="translate(194, 84)">
@@ -99,24 +92,24 @@
 
     <!-- Inspector Column -->
     <rect x="336" y="54" width="134" height="174" rx="10" fill="#111318" stroke="#27272A" />
-    <text x="348" y="74" fill="#71717A" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">V2 SLOTS &amp; QA</text>
-    <text x="348" y="96" fill="#D4D4D8" font-family="ui-monospace, monospace" font-size="10">aspect: 16:9 ↔ 9:16</text>
+    <text x="348" y="74" fill="#71717A" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">LAYOUT</text>
+    <text x="348" y="96" fill="#D4D4D8" font-family="ui-monospace, monospace" font-size="10">Position</text>
     <rect x="348" y="104" width="110" height="5" rx="2.5" fill="#27272A" />
     <rect x="348" y="104" width="82" height="5" rx="2.5" fill="#FAFAFA" />
-    <text x="348" y="128" fill="#D4D4D8" font-family="ui-monospace, monospace" font-size="10">ducking: -12.0 dB</text>
+    <text x="348" y="128" fill="#D4D4D8" font-family="ui-monospace, monospace" font-size="10">Scale</text>
     <rect x="348" y="136" width="110" height="5" rx="2.5" fill="#27272A" />
     <rect x="348" y="136" width="90" height="5" rx="2.5" fill="#A1A1AA" />
     <rect x="348" y="158" width="110" height="24" rx="5" fill="#18181B" stroke="#3F3F46" />
-    <text x="357" y="174" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="9.5">✓ Frame &amp; Audio QA</text>
+    <text x="357" y="174" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="9.5">Text layer</text>
     <rect x="348" y="190" width="110" height="24" rx="5" fill="#18181B" stroke="#3F3F46" />
-    <text x="357" y="206" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="9.5">✓ 3-Way Merge Safe</text>
+    <text x="357" y="206" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="9.5">Chart layer</text>
 
     <!-- Bottom Timeline -->
     <rect x="18" y="240" width="452" height="70" rx="10" fill="#0B0C10" stroke="#27272A" />
-    <text x="32" y="260" fill="#52525B" font-family="ui-monospace, monospace" font-size="9.5">TIMELINE · KINE</text>
-    <text x="32" y="280" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">stage.pbr</text>
+    <text x="32" y="260" fill="#52525B" font-family="ui-monospace, monospace" font-size="9.5">TIMELINE</text>
+    <text x="32" y="280" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">Scene</text>
     <rect x="102" y="271" width="352" height="9" rx="4.5" fill="#3F3F46" />
-    <text x="32" y="298" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">word.sync</text>
+    <text x="32" y="298" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">Title</text>
     <rect x="122" y="289" width="92" height="9" rx="4.5" fill="#A1A1AA" />
     <rect x="228" y="289" width="140" height="9" rx="4.5" fill="#FAFAFA" />
     <line x1="246" y1="246" x2="246" y2="304" stroke="#FAFAFA" stroke-width="1.6" />

@@ -1,11 +1,19 @@
 kinelume (映律) — Motion, by design.
 Copyright 2026 kinelume Contributors.
 
-This product is licensed under the Apache License, Version 2.0.
+Original kinelume code and documentation are licensed under the Apache License,
+Version 2.0. The complete license text is provided in LICENSE.
 
-External runtime tools invoked as out-of-process CLI boundaries (not statically
-linked into kinelume core):
-  - Google Chrome / Chrome for Testing (Chromium BSD / Google Chrome Terms)
-  - Blender 4.2 LTS (GNU GPL v3 — invoked strictly via headless CLI subprocess)
-  - FFmpeg / FFprobe (LGPL / GPL — invoked strictly via CLI subprocess)
-  - Kinocut (Apache License 2.0)
+Third-party dependencies, runtime tools, fonts, and imported assets retain their
+own licenses and attribution notices. This also applies to components included
+in a desktop bundle or invoked as external tools.
+
+Runtime tools used by the installation and rendering paths include:
+  - Node.js
+  - Google Chrome / Chrome for Testing / Chromium
+  - FFmpeg / FFprobe
+  - Kinocut
+  - Blender (for 3D rendering)
+
+Consult the license and attribution files supplied with the exact versions you
+use or redistribute. Asset packages carry their own license metadata and notices.
