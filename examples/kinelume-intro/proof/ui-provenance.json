@@ -1,0 +1,25 @@
+{
+  "renderer": "apps/mcp-app/src/workbench/director.ts#buildDirectorResourceDocument",
+  "controller": "apps/mcp-app/src/workbench/director.ts#buildDirectorBootstrapScript",
+  "sceneEvaluator": "packages/core/src/motion-scene/evaluate.ts#evaluate",
+  "sourceHashes": {
+    "examples/kinelume-intro/proof-edit.mjs": "sha256:65ddd54093cd9b418df8f4f5c326d6d69353fcf64d2224726fdf6baeb449c626",
+    "packages/core/src/scene-studio/ops/apply.ts": "sha256:0aa855b2f142a02a1ab2b12bab01231101c1b97b5b30bbcecf78ea75d8d0c829",
+    "packages/core/src/scene-studio/merge/merge.ts": "sha256:aa8a40cf347e4e49eed33bd79d59dd22f30f8da81c83b06b29daa25ce84fdafa",
+    "packages/core/src/motion-scene/evaluate.ts": "sha256:6f045b1bbf7edfd522892291b2ae095c27b73d35b6d81ca802270f8d64fc9e72",
+    "apps/mcp-app/src/workbench/director.ts": "sha256:799e9234c1d9c846b7eba6ed48b102e8413175defa01c685582b93ee7ac8293e",
+    "apps/mcp-app/src/workbench/generated/studio-client-runtime.ts": "sha256:903e9fa2eca00f72dae6c45a022c9abcac27514e16edc5f9c71f8cc58767e49b"
+  },
+  "embeddedViewRuntimeCount": 1,
+  "embeddedViewNestedIframeCount": 0,
+  "hostTransport": "read-only local evidence replay",
+  "modelApiCalls": 0,
+  "persistedRevisions": 0,
+  "persistedJournalEntries": 0,
+  "screenshotViewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "readinessExpression": "window.__KINELUME_PROOF__.ready === true",
+  "stateExpression": "document.getElementById('workbench').contentWindow.__MOTION_MCP_APP_VIEW__.studio.getState()"
+}

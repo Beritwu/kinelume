@@ -1,0 +1,145 @@
+name: Render Kinelume introduction
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "examples/kinelume-intro/**"
+      - ".github/workflows/render-intro.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kinelume-intro-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  produce:
+    name: Native frames, verified film and shared media
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "2"
+    steps:
+      - name: Checkout the exact source revision
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: pnpm
+
+      - name: Install the pinned workspace
+        run: pnpm install --frozen-lockfile
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install encoding, font and score dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-cjk fonts-liberation
+          python -m pip install numpy==2.2.6
+          ffmpeg -version
+          ffprobe -version
+
+      - name: Install and select the repository's locked Chrome
+        working-directory: packages/renderer-canvas
+        run: |
+          node --experimental-strip-types --input-type=module <<'JS'
+          import { appendFileSync } from "node:fs";
+          import { homedir } from "node:os";
+          import { join } from "node:path";
+          import { execFileSync } from "node:child_process";
+          import { Browser, install } from "@puppeteer/browsers";
+          import { LOCKED_CHROME_VERSION } from "./src/chrome-version-lock/policy.ts";
+          const browser = await install({
+            browser: Browser.CHROME,
+            buildId: LOCKED_CHROME_VERSION,
+            cacheDir: join(homedir(), ".cache", "puppeteer"),
+          });
+          const version = execFileSync(browser.executablePath, ["--version"], { encoding: "utf8" });
+          if (!version.includes(LOCKED_CHROME_VERSION)) throw new Error(version);
+          console.log(version.trim());
+          appendFileSync(process.env.GITHUB_ENV, `MOTION_CHROME_BIN=${browser.executablePath}\n`);
+          JS
+
+      - name: Execute the real edit and merge proof
+        run: |
+          node --experimental-transform-types --import ./e2e/repair-path/register-ts-loader.mjs examples/kinelume-intro/proof-edit.mjs
+
+      - name: Capture the real Workbench through Kinelume's native renderer
+        run: |
+          node --experimental-transform-types --import ./e2e/repair-path/register-ts-loader.mjs examples/kinelume-intro/proof/capture-workbench.mjs
+
+      - name: Render representative native frames and the contact sheet
+        run: |
+          node examples/kinelume-intro/render.mjs --frames=120,570,1050,1500,1950,2400,2850,3420 --name=storyboard
+          node examples/kinelume-intro/render.mjs --bundle --name=kinelume-player
+
+      - name: Render all declared variants in landscape and portrait
+        run: |
+          for variant in default poster slate lime edit-before edit-after; do
+            node examples/kinelume-intro/render.mjs --variant="$variant" --still=120 --name="variant-$variant-wide"
+            node examples/kinelume-intro/render.mjs --variant="$variant" --aspect=9:16 --still=120 --name="variant-$variant-portrait"
+          done
+
+      - name: Upload early proof and stills for visual review
+        uses: actions/upload-artifact@v4
+        with:
+          name: kinelume-intro-proof-${{ github.sha }}
+          retention-days: 14
+          if-no-files-found: error
+          path: |
+            examples/kinelume-intro/proof/
+            examples/kinelume-intro/project.json
+            examples/kinelume-intro/output/*-stills/
+            examples/kinelume-intro/output/*-contact-sheet.png
+            examples/kinelume-intro/output/*.manifest.json
+            examples/kinelume-intro/output/kinelume-player.html
+
+      - name: Generate the original 120-second stereo score
+        run: python examples/kinelume-intro/audio/generate_score.py
+
+      - name: Render and verify the complete 3600-frame film
+        run: |
+          node examples/kinelume-intro/render.mjs --audio=examples/kinelume-intro/output/score.wav --name=kinelume-intro --chunk=180 --concurrency=2
+
+      - name: Render and verify the 450-frame silent website hero
+        run: |
+          node examples/kinelume-intro/render.mjs --range=0:450 --name=kinelume-hero --chunk=180 --concurrency=2
+
+      - name: Package shared film, GIF, poster, audio, subtitles and manifests
+        run: node examples/kinelume-intro/package-media.mjs
+
+      - name: Upload the complete verified media package
+        uses: actions/upload-artifact@v4
+        with:
+          name: kinelume-intro-media-${{ github.sha }}
+          retention-days: 30
+          if-no-files-found: error
+          compression-level: 0
+          path: examples/kinelume-intro/output/release/
+
+      - name: Preserve available diagnostics if production fails
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kinelume-intro-diagnostics-${{ github.sha }}
+          retention-days: 7
+          if-no-files-found: warn
+          include-hidden-files: true
+          path: |
+            examples/kinelume-intro/output/*.manifest.json
+            examples/kinelume-intro/output/.work/**/chunks/*.json
+            examples/kinelume-intro/proof/*captures.json
+            examples/kinelume-intro/proof/evidence.json

@@ -1,0 +1,317 @@
+{
+  "width": 1280,
+  "height": 720,
+  "frame": 90,
+  "layers": [
+    {
+      "layerId": "background",
+      "kind": "shape",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "shape": "rect",
+        "w": 1280,
+        "h": 720,
+        "fill": "#101216"
+      }
+    },
+    {
+      "layerId": "top_rule",
+      "kind": "shape",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        84,
+        92
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "shape": "rect",
+        "w": 1112,
+        "h": 1,
+        "fill": "#42454a"
+      }
+    },
+    {
+      "layerId": "brand",
+      "kind": "text",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        84,
+        42
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "text": "KINELUME",
+        "fontSize": 24,
+        "fontFamily": "Arial",
+        "fontWeight": 700,
+        "fill": "#f2f0e9"
+      }
+    },
+    {
+      "layerId": "eyebrow",
+      "kind": "text",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        84,
+        150
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "text": "OPEN SOURCE. OPEN ENDED.",
+        "fontSize": 18,
+        "fontFamily": "Arial",
+        "fontWeight": 400,
+        "fill": "#a6a5a1"
+      }
+    },
+    {
+      "layerId": "orbit",
+      "kind": "shape",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        812,
+        187
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "shape": "ellipse",
+        "w": 316,
+        "h": 316,
+        "fill": "#101216",
+        "stroke": "#626463",
+        "strokeWidth": 1
+      }
+    },
+    {
+      "layerId": "orb",
+      "kind": "shape",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        844,
+        219
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "shape": "ellipse",
+        "w": 252,
+        "h": 252,
+        "fill": "#f76b48"
+      }
+    },
+    {
+      "layerId": "accent",
+      "kind": "shape",
+      "matrix": [
+        0.9902680687415704,
+        -0.13917310096006544,
+        0.13917310096006544,
+        0.9902680687415704,
+        1018,
+        150
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "shape": "rect",
+        "w": 138,
+        "h": 138,
+        "fill": "#d5c5f5",
+        "radius": 12
+      }
+    },
+    {
+      "layerId": "small_orb",
+      "kind": "shape",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        803,
+        422
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "shape": "ellipse",
+        "w": 60,
+        "h": 60,
+        "fill": "#e7e8df"
+      }
+    },
+    {
+      "layerId": "orbit_dot",
+      "kind": "shape",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        1122,
+        333
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "shape": "ellipse",
+        "w": 14,
+        "h": 14,
+        "fill": "#e7e8df"
+      }
+    },
+    {
+      "layerId": "graphic_caption",
+      "kind": "text",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        855,
+        542
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "text": "BUILT TO KEEP MOVING",
+        "fontSize": 16,
+        "fontFamily": "Arial",
+        "fontWeight": 400,
+        "fill": "#a6a5a1"
+      }
+    },
+    {
+      "layerId": "bottom_rule",
+      "kind": "shape",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        84,
+        604
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "shape": "rect",
+        "w": 1112,
+        "h": 1,
+        "fill": "#42454a"
+      }
+    },
+    {
+      "layerId": "footer",
+      "kind": "text",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        84,
+        630
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "text": "An editable scene. Every layer is yours.",
+        "fontSize": 18,
+        "fontFamily": "Arial",
+        "fontWeight": 400,
+        "fill": "#a6a5a1"
+      }
+    },
+    {
+      "layerId": "page",
+      "kind": "text",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        1150,
+        630
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "text": "01",
+        "fontSize": 18,
+        "fontFamily": "Arial",
+        "fontWeight": 400,
+        "fill": "#f2f0e9"
+      }
+    },
+    {
+      "layerId": "subtitle",
+      "kind": "text",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        88,
+        326
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "text": "Create. Refine. Keep editing.",
+        "fontSize": 28,
+        "fontFamily": "Arial",
+        "fontWeight": 400,
+        "fill": "#bdbeb9"
+      }
+    },
+    {
+      "layerId": "title",
+      "kind": "text",
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        84,
+        196
+      ],
+      "opacity": 1,
+      "effects": [],
+      "source": {
+        "text": "Make it yours.",
+        "fontSize": 84,
+        "fontFamily": "Arial",
+        "fontWeight": 700,
+        "fill": "#f2f0e9"
+      }
+    }
+  ]
+}

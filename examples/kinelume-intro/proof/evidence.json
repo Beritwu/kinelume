@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "example": "kinelume-intro",
+  "composition": {
+    "id": "main",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "durationFrames": 300
+  },
+  "provenance": {
+    "kind": "executed-core-edit-proof",
+    "repositoryCommit": "de068a8305ce8ccf1f5de433f443bfa6c248cac6",
+    "sourceHashes": {
+      "examples/kinelume-intro/proof-edit.mjs": "sha256:65ddd54093cd9b418df8f4f5c326d6d69353fcf64d2224726fdf6baeb449c626",
+      "packages/core/src/scene-studio/ops/apply.ts": "sha256:0aa855b2f142a02a1ab2b12bab01231101c1b97b5b30bbcecf78ea75d8d0c829",
+      "packages/core/src/scene-studio/merge/merge.ts": "sha256:aa8a40cf347e4e49eed33bd79d59dd22f30f8da81c83b06b29daa25ce84fdafa",
+      "packages/core/src/motion-scene/evaluate.ts": "sha256:6f045b1bbf7edfd522892291b2ae095c27b73d35b6d81ca802270f8d64fc9e72",
+      "apps/mcp-app/src/workbench/director.ts": "sha256:799e9234c1d9c846b7eba6ed48b102e8413175defa01c685582b93ee7ac8293e",
+      "apps/mcp-app/src/workbench/generated/studio-client-runtime.ts": "sha256:903e9fa2eca00f72dae6c45a022c9abcac27514e16edc5f9c71f8cc58767e49b"
+    },
+    "humanAction": "Authored layout operations executed with production applyOps; not a recording of mouse input.",
+    "aiAction": "Agent-authored copy-only patch executed with production applyOps; no external model API was called.",
+    "merge": "Production threeWayMerge(base, humanEditedHead, aiVersion, { prefer: 'report', validate: true }).",
+    "workbench": "Unmodified production Workbench HTML/CSS/controller, served by a read-only local replay host. The scenes are real merge inputs/outputs; there is no persisted server journal."
+  },
+  "files": {
+    "base": "base.json",
+    "before": "before.json",
+    "ai": "ai.json",
+    "after": "after.json"
+  },
+  "hashes": {
+    "base": "sha256:ecd5f503afcea59a0fb22c2465f2238697171daa2d7a67cb896bd5f9665c3eb8",
+    "before": "sha256:152c58f216e7b97b3a0dac0af1451a671c4b3f84fd4b1336c5bf94fd81d62727",
+    "ai": "sha256:45325fa2d2db8cbeeb5d7add785d99b40418c15875ae1e49b802687a33124f8a",
+    "after": "sha256:faf026f58e5bf45d8e009a8a97682ecb870e5a7ad0635f221e4b98684d001877"
+  },
+  "humanOps": [
+    {
+      "t": "track.setStatic",
+      "comp": "main",
+      "layerId": "title",
+      "prop": "position",
+      "value": [
+        84,
+        196
+      ]
+    },
+    {
+      "t": "track.setStatic",
+      "comp": "main",
+      "layerId": "subtitle",
+      "prop": "position",
+      "value": [
+        88,
+        326
+      ]
+    },
+    {
+      "t": "track.setStatic",
+      "comp": "main",
+      "layerId": "accent",
+      "prop": "position",
+      "value": [
+        1018,
+        150
+      ]
+    },
+    {
+      "t": "track.setStatic",
+      "comp": "main",
+      "layerId": "accent",
+      "prop": "rotation",
+      "value": -8
+    }
+  ],
+  "humanRecords": [
+    {
+      "r": "field.set",
+      "comp": "main",
+      "layerId": "title",
+      "path": "transform.position",
+      "from": {
+        "kind": "static",
+        "value": [
+          84,
+          236
+        ]
+      },
+      "to": {
+        "kind": "static",
+        "value": [
+          84,
+          196
+        ]
+      }
+    },
+    {
+      "r": "field.set",
+      "comp": "main",
+      "layerId": "subtitle",
+      "path": "transform.position",
+      "from": {
+        "kind": "static",
+        "value": [
+          88,
+          366
+        ]
+      },
+      "to": {
+        "kind": "static",
+        "value": [
+          88,
+          326
+        ]
+      }
+    },
+    {
+      "r": "field.set",
+      "comp": "main",
+      "layerId": "accent",
+      "path": "transform.position",
+      "from": {
+        "kind": "static",
+        "value": [
+          988,
+          174
+        ]
+      },
+      "to": {
+        "kind": "static",
+        "value": [
+          1018,
+          150
+        ]
+      }
+    },
+    {
+      "r": "field.set",
+      "comp": "main",
+      "layerId": "accent",
+      "path": "transform.rotation",
+      "from": {
+        "kind": "static",
+        "value": 14
+      },
+      "to": {
+        "kind": "static",
+        "value": -8
+      }
+    }
+  ],
+  "aiOps": [
+    {
+      "t": "field.set",
+      "comp": "main",
+      "layerId": "title",
+      "path": "source.text",
+      "to": "Make it yours."
+    },
+    {
+      "t": "field.set",
+      "comp": "main",
+      "layerId": "subtitle",
+      "path": "source.text",
+      "to": "Create. Refine. Keep editing."
+    }
+  ],
+  "aiRecords": [
+    {
+      "r": "field.set",
+      "comp": "main",
+      "layerId": "title",
+      "path": "source.text",
+      "from": "Make it move.",
+      "to": "Make it yours."
+    },
+    {
+      "r": "field.set",
+      "comp": "main",
+      "layerId": "subtitle",
+      "path": "source.text",
+      "from": "An open source motion studio.",
+      "to": "Create. Refine. Keep editing."
+    }
+  ],
+  "merge": {
+    "conflicts": [],
+    "overridden": [],
+    "changedPaths": [
+      "compositions.main.layers.13.source.text",
+      "compositions.main.layers.14.source.text"
+    ]
+  },
+  "result": {
+    "title": {
+      "layerId": "title",
+      "before": "Make it move.",
+      "after": "Make it yours.",
+      "basePosition": [
+        84,
+        236
+      ],
+      "humanPosition": [
+        84,
+        196
+      ],
+      "mergedPosition": [
+        84,
+        196
+      ]
+    },
+    "subtitle": {
+      "layerId": "subtitle",
+      "before": "An open source motion studio.",
+      "after": "Create. Refine. Keep editing.",
+      "mergedPosition": [
+        88,
+        326
+      ]
+    },
+    "accent": {
+      "layerId": "accent",
+      "mergedPosition": [
+        1018,
+        150
+      ],
+      "mergedRotation": -8
+    },
+    "onlyCopyChanged": true,
+    "humanLayoutPreserved": true,
+    "allEvaluatedMatricesUnchanged": true,
+    "validated": true
+  }
+}

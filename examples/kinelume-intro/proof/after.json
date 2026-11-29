@@ -1,0 +1,358 @@
+{
+  "sceneVersion": "1",
+  "fps": 30,
+  "nextLayerSeq": 18,
+  "compositions": {
+    "main": {
+      "width": 1280,
+      "height": 720,
+      "durationFrames": 300,
+      "layers": [
+        {
+          "layerId": "background",
+          "kind": "shape",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "shape": "rect",
+            "w": 1280,
+            "h": 720,
+            "fill": "#101216"
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                0,
+                0
+              ]
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "top_rule",
+          "kind": "shape",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "shape": "rect",
+            "w": 1112,
+            "h": 1,
+            "fill": "#42454a"
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                84,
+                92
+              ]
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "brand",
+          "kind": "text",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "text": "KINELUME",
+            "fontSize": 24,
+            "fontFamily": "Arial",
+            "fontWeight": 700,
+            "fill": "#f2f0e9"
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                84,
+                42
+              ]
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "eyebrow",
+          "kind": "text",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "text": "OPEN SOURCE. OPEN ENDED.",
+            "fontSize": 18,
+            "fontFamily": "Arial",
+            "fontWeight": 400,
+            "fill": "#a6a5a1"
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                84,
+                150
+              ]
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "orbit",
+          "kind": "shape",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "shape": "ellipse",
+            "w": 316,
+            "h": 316,
+            "fill": "#101216",
+            "stroke": "#626463",
+            "strokeWidth": 1
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                812,
+                187
+              ]
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "orb",
+          "kind": "shape",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "shape": "ellipse",
+            "w": 252,
+            "h": 252,
+            "fill": "#f76b48"
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                844,
+                219
+              ]
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "accent",
+          "kind": "shape",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "shape": "rect",
+            "w": 138,
+            "h": 138,
+            "fill": "#d5c5f5",
+            "radius": 12
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                1018,
+                150
+              ]
+            },
+            "rotation": {
+              "kind": "static",
+              "value": -8
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "small_orb",
+          "kind": "shape",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "shape": "ellipse",
+            "w": 60,
+            "h": 60,
+            "fill": "#e7e8df"
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                803,
+                422
+              ]
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "orbit_dot",
+          "kind": "shape",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "shape": "ellipse",
+            "w": 14,
+            "h": 14,
+            "fill": "#e7e8df"
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                1122,
+                333
+              ]
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "graphic_caption",
+          "kind": "text",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "text": "BUILT TO KEEP MOVING",
+            "fontSize": 16,
+            "fontFamily": "Arial",
+            "fontWeight": 400,
+            "fill": "#a6a5a1"
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                855,
+                542
+              ]
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "bottom_rule",
+          "kind": "shape",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "shape": "rect",
+            "w": 1112,
+            "h": 1,
+            "fill": "#42454a"
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                84,
+                604
+              ]
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "footer",
+          "kind": "text",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "text": "An editable scene. Every layer is yours.",
+            "fontSize": 18,
+            "fontFamily": "Arial",
+            "fontWeight": 400,
+            "fill": "#a6a5a1"
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                84,
+                630
+              ]
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "page",
+          "kind": "text",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "text": "01",
+            "fontSize": 18,
+            "fontFamily": "Arial",
+            "fontWeight": 400,
+            "fill": "#f2f0e9"
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                1150,
+                630
+              ]
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "subtitle",
+          "kind": "text",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "text": "Create. Refine. Keep editing.",
+            "fontSize": 28,
+            "fontFamily": "Arial",
+            "fontWeight": 400,
+            "fill": "#bdbeb9"
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                88,
+                326
+              ]
+            }
+          },
+          "effects": []
+        },
+        {
+          "layerId": "title",
+          "kind": "text",
+          "inFrame": 0,
+          "outFrame": 300,
+          "source": {
+            "text": "Make it yours.",
+            "fontSize": 84,
+            "fontFamily": "Arial",
+            "fontWeight": 700,
+            "fill": "#f2f0e9"
+          },
+          "transform": {
+            "position": {
+              "kind": "static",
+              "value": [
+                84,
+                196
+              ]
+            }
+          },
+          "effects": []
+        }
+      ]
+    }
+  }
+}
